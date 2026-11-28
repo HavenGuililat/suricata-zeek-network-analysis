@@ -1,0 +1,18 @@
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Notice: suricata: This is Suricata version 8.0.7 RELEASE running in USER mode
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: cpu: CPUs/cores online: 3
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: suricata: Setting engine mode to IDS mode by default
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: exception-policy: master exception-policy set to: auto
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: suricata: Preparing unexpected signal handling
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: logopenfile: fast output device (regular) initialized: fast.log
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: logopenfile: eve-log output device (regular) initialized: eve.json
+[47530 - Suricata-Main] 2026-10-28 19:51:31 Info: logopenfile: stats output device (regular) initialized: stats.log
+[47530 - Suricata-Main] 2026-10-28 19:51:50 Info: detect: 1 rule files processed. 53098 rules successfully loaded, 0 rules failed, 0 rules skipped
+[47530 - Suricata-Main] 2026-10-28 19:51:50 Info: threshold-config: Threshold config parsed: 0 rule(s) found
+[47530 - Suricata-Main] 2026-10-28 19:51:50 Info: detect: 53103 signatures processed. 1248 are IP-only rules, 4540 are inspecting packet payload, 47079 inspect application layer, 110 are decoder event only
+[48129 - RX#01] 2026-10-28 19:51:53 Info: pcap: Starting file run for /srv/packet-captures/baseline01/baseline.pcapng
+[47530 - Suricata-Main] 2026-10-28 19:51:53 Notice: threads: Threads created -> RX: 1 W: 3 FM: 1 FR: 1   Engine started.
+[48129 - RX#01] 2026-10-28 19:51:53 Info: pcap: pcap file /srv/packet-captures/baseline01/baseline.pcapng end of file reached (pcap err code 0)
+[47530 - Suricata-Main] 2026-10-28 19:51:53 Notice: suricata: Signal Received.  Stopping engine.
+[47530 - Suricata-Main] 2026-10-28 19:51:53 Info: suricata: time elapsed 0.143s
+[48129 - RX#01] 2026-10-28 19:51:53 Notice: pcap: read 1 file, 13707 packets, 5058830 bytes
+[47530 - Suricata-Main] 2026-10-28 19:51:53 Info: counters: Alerts: 285

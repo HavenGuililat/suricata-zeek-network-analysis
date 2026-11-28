@@ -1,0 +1,9 @@
+SignatureID,Signature,Classification,Severity,Count
+9000001,SIMULATED Nmap Scan Activity,Attempted Information Leak,2,210
+9000002,SIMULATED SSH Brute Force,Attempted Administrator Privilege Gain,1,110
+9000003,SIMULATED DNS Tunneling Pattern,Potentially Bad Traffic,1,90
+9000004,SIMULATED HTTP Admin Path Probe,Web Application Attack,2,160
+9000005,SIMULATED Periodic Beaconing,A Network Trojan was detected,1,85
+9000006,SIMULATED SMB Lateral Movement,Potential Corporate Privacy Violation,1,75
+9000007,SIMULATED TLS Unusual SNI,Potentially Bad Traffic,2,95
+9000008,SIMULATED Cleartext Credential Attempt,Policy Violation,2,65

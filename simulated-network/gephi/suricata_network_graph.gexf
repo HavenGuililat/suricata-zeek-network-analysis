@@ -1,0 +1,4564 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-11-12">
+    <creator>NetworkX 2.8.8</creator>
+  </meta>
+  <graph defaultedgetype="directed" mode="static" name="">
+    <attributes mode="static" class="edge">
+      <attribute id="2" title="protocol" type="string" />
+      <attribute id="3" title="port" type="string" />
+      <attribute id="4" title="alert_count" type="long" />
+    </attributes>
+    <attributes mode="static" class="node">
+      <attribute id="0" title="role" type="string" />
+      <attribute id="1" title="segment" type="string" />
+    </attributes>
+    <nodes>
+      <node id="192.168.50.1" label="HQ-Gateway">
+        <attvalues>
+          <attvalue for="0" value="Gateway" />
+          <attvalue for="1" value="Infrastructure" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.2" label="DNS-01">
+        <attvalues>
+          <attvalue for="0" value="DNS Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.3" label="WEB-01">
+        <attvalues>
+          <attvalue for="0" value="Web Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.4" label="MAIL-01">
+        <attvalues>
+          <attvalue for="0" value="Mail Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.5" label="DB-01">
+        <attvalues>
+          <attvalue for="0" value="Database Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.6" label="FILE-01">
+        <attvalues>
+          <attvalue for="0" value="File Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.7" label="AUTH-01">
+        <attvalues>
+          <attvalue for="0" value="Directory Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.8" label="MON-01">
+        <attvalues>
+          <attvalue for="0" value="Monitoring Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.9" label="BACKUP-01">
+        <attvalues>
+          <attvalue for="0" value="Backup Server" />
+          <attvalue for="1" value="Server VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.20" label="WS-20">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.21" label="WS-21">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.22" label="WS-22">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.23" label="WS-23">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.24" label="WS-24">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.25" label="WS-25">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.26" label="WS-26">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.27" label="WS-27">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.28" label="WS-28">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.29" label="WS-29">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.30" label="WS-30">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.31" label="WS-31">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.32" label="WS-32">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.33" label="WS-33">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.34" label="WS-34">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.35" label="WS-35">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.36" label="WS-36">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.37" label="WS-37">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.38" label="WS-38">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.39" label="WS-39">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.40" label="WS-40">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.41" label="WS-41">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.42" label="WS-42">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.43" label="WS-43">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.44" label="WS-44">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.45" label="WS-45">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.46" label="WS-46">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.47" label="WS-47">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.48" label="WS-48">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.49" label="WS-49">
+        <attvalues>
+          <attvalue for="0" value="Workstation" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.50" label="LAPTOP-50">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.51" label="LAPTOP-51">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.52" label="LAPTOP-52">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.53" label="LAPTOP-53">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.54" label="LAPTOP-54">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.55" label="LAPTOP-55">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.56" label="LAPTOP-56">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.57" label="LAPTOP-57">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.58" label="LAPTOP-58">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.59" label="LAPTOP-59">
+        <attvalues>
+          <attvalue for="0" value="Laptop" />
+          <attvalue for="1" value="User VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.70" label="IOT-70">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.71" label="IOT-71">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.72" label="IOT-72">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.73" label="IOT-73">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.74" label="IOT-74">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.75" label="IOT-75">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.76" label="IOT-76">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.77" label="IOT-77">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.78" label="IOT-78">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="192.168.50.79" label="IOT-79">
+        <attvalues>
+          <attvalue for="0" value="IoT Device" />
+          <attvalue for="1" value="IoT VLAN" />
+        </attvalues>
+      </node>
+      <node id="10.50.0.2" label="VPN-02">
+        <attvalues>
+          <attvalue for="0" value="VPN Client" />
+          <attvalue for="1" value="VPN Pool" />
+        </attvalues>
+      </node>
+      <node id="10.50.0.3" label="VPN-03">
+        <attvalues>
+          <attvalue for="0" value="VPN Client" />
+          <attvalue for="1" value="VPN Pool" />
+        </attvalues>
+      </node>
+      <node id="10.50.0.4" label="VPN-04">
+        <attvalues>
+          <attvalue for="0" value="VPN Client" />
+          <attvalue for="1" value="VPN Pool" />
+        </attvalues>
+      </node>
+      <node id="10.50.0.5" label="VPN-05">
+        <attvalues>
+          <attvalue for="0" value="VPN Client" />
+          <attvalue for="1" value="VPN Pool" />
+        </attvalues>
+      </node>
+      <node id="10.50.0.6" label="VPN-06">
+        <attvalues>
+          <attvalue for="0" value="VPN Client" />
+          <attvalue for="1" value="VPN Pool" />
+        </attvalues>
+      </node>
+      <node id="198.51.100.10" label="EXT-WEB-A">
+        <attvalues>
+          <attvalue for="0" value="External Service" />
+          <attvalue for="1" value="TEST-NET External" />
+        </attvalues>
+      </node>
+      <node id="198.51.100.20" label="EXT-WEB-B">
+        <attvalues>
+          <attvalue for="0" value="External Service" />
+          <attvalue for="1" value="TEST-NET External" />
+        </attvalues>
+      </node>
+      <node id="198.51.100.53" label="EXT-DNS">
+        <attvalues>
+          <attvalue for="0" value="External DNS" />
+          <attvalue for="1" value="TEST-NET External" />
+        </attvalues>
+      </node>
+      <node id="203.0.113.25" label="SIM-Scanner">
+        <attvalues>
+          <attvalue for="0" value="Simulated Threat" />
+          <attvalue for="1" value="TEST-NET External" />
+        </attvalues>
+      </node>
+      <node id="203.0.113.44" label="SIM-C2">
+        <attvalues>
+          <attvalue for="0" value="Simulated Threat" />
+          <attvalue for="1" value="TEST-NET External" />
+        </attvalues>
+      </node>
+      <node id="203.0.113.77" label="SIM-Probe">
+        <attvalues>
+          <attvalue for="0" value="Simulated Threat" />
+          <attvalue for="1" value="TEST-NET External" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="192.168.50.20" target="192.168.50.2" id="0" weight="12">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="192.168.50.3" id="1" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="192.168.50.6" id="2" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="192.168.50.8" id="3" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="198.51.100.10" id="4" weight="13">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="198.51.100.20" id="5" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="198.51.100.53" id="6" weight="4">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.20" target="203.0.113.44" id="7" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="192.168.50.2" id="8" weight="14">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="192.168.50.3" id="9" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="192.168.50.4" id="10" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="192.168.50.6" id="11" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="198.51.100.10" id="12" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="198.51.100.20" id="13" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="198.51.100.53" id="14" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.21" target="203.0.113.44" id="15" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.2" id="16" weight="18">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.3" id="17" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.32" id="18" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.4" id="19" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.5" id="20" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.6" id="21" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.70" id="22" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="192.168.50.8" id="23" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="198.51.100.10" id="24" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="198.51.100.20" id="25" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="198.51.100.53" id="26" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.22" target="203.0.113.44" id="27" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.2" id="28" weight="12">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.3" id="29" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.36" id="30" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.4" id="31" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.40" id="32" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.6" id="33" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.77" id="34" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="192.168.50.8" id="35" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="198.51.100.10" id="36" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="198.51.100.20" id="37" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="198.51.100.53" id="38" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.23" target="203.0.113.44" id="39" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="192.168.50.2" id="40" weight="14">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="192.168.50.3" id="41" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="192.168.50.33" id="42" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="192.168.50.4" id="43" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="192.168.50.6" id="44" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="192.168.50.9" id="45" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="198.51.100.10" id="46" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="198.51.100.20" id="47" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="198.51.100.53" id="48" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.24" target="203.0.113.44" id="49" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="192.168.50.2" id="50" weight="10">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="192.168.50.3" id="51" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="192.168.50.4" id="52" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="192.168.50.6" id="53" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="192.168.50.8" id="54" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="192.168.50.9" id="55" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="198.51.100.10" id="56" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="198.51.100.20" id="57" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="198.51.100.53" id="58" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.25" target="203.0.113.44" id="59" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.2" id="60" weight="17">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.3" id="61" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.4" id="62" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.6" id="63" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.7" id="64" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.8" id="65" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="192.168.50.9" id="66" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="198.51.100.10" id="67" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="198.51.100.20" id="68" weight="13">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="198.51.100.53" id="69" weight="4">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.26" target="203.0.113.44" id="70" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.2" id="71" weight="11">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.3" id="72" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.4" id="73" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.53" id="74" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.6" id="75" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.8" id="76" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="192.168.50.9" id="77" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="198.51.100.10" id="78" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="198.51.100.20" id="79" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="198.51.100.53" id="80" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.27" target="203.0.113.44" id="81" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="192.168.50.2" id="82" weight="16">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="192.168.50.3" id="83" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="192.168.50.4" id="84" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="192.168.50.49" id="85" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="192.168.50.6" id="86" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="198.51.100.10" id="87" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="198.51.100.20" id="88" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="198.51.100.53" id="89" weight="4">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.28" target="203.0.113.44" id="90" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.2" id="91" weight="14">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.3" id="92" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.4" id="93" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.40" id="94" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.6" id="95" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.7" id="96" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="192.168.50.9" id="97" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="198.51.100.10" id="98" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="198.51.100.20" id="99" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="198.51.100.53" id="100" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.29" target="203.0.113.44" id="101" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.2" id="102" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.3" id="103" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.38" id="104" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.4" id="105" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.54" id="106" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.58" id="107" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.6" id="108" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="192.168.50.7" id="109" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="198.51.100.10" id="110" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="198.51.100.20" id="111" weight="13">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.30" target="203.0.113.44" id="112" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.2" id="113" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.3" id="114" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.4" id="115" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.46" id="116" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.5" id="117" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.6" id="118" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.7" id="119" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.77" id="120" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="192.168.50.9" id="121" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="198.51.100.10" id="122" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="198.51.100.20" id="123" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.31" target="203.0.113.44" id="124" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="192.168.50.2" id="125" weight="17">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="192.168.50.3" id="126" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="192.168.50.4" id="127" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="192.168.50.5" id="128" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="192.168.50.6" id="129" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="192.168.50.71" id="130" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="198.51.100.10" id="131" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="198.51.100.20" id="132" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="198.51.100.53" id="133" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.32" target="203.0.113.44" id="134" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="192.168.50.2" id="135" weight="10">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="192.168.50.3" id="136" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="192.168.50.4" id="137" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="192.168.50.6" id="138" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="192.168.50.8" id="139" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="192.168.50.9" id="140" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="198.51.100.10" id="141" weight="13">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="198.51.100.20" id="142" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="198.51.100.53" id="143" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.33" target="203.0.113.44" id="144" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.2" id="145" weight="20">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.3" id="146" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.38" id="147" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.4" id="148" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.48" id="149" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.50" id="150" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.58" id="151" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.6" id="152" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.7" id="153" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="192.168.50.73" id="154" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="198.51.100.10" id="155" weight="15">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="198.51.100.20" id="156" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.34" target="198.51.100.53" id="157" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.2" id="158" weight="17">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.29" id="159" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.3" id="160" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.4" id="161" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.5" id="162" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.6" id="163" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.7" id="164" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="192.168.50.9" id="165" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="198.51.100.10" id="166" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="198.51.100.20" id="167" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="198.51.100.53" id="168" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.35" target="203.0.113.44" id="169" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="192.168.50.2" id="170" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="192.168.50.3" id="171" weight="16">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="192.168.50.4" id="172" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="192.168.50.6" id="173" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="198.51.100.10" id="174" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="198.51.100.20" id="175" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="198.51.100.53" id="176" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.36" target="203.0.113.44" id="177" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.2" id="178" weight="9">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.3" id="179" weight="13">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.38" id="180" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.4" id="181" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.5" id="182" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.6" id="183" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="192.168.50.8" id="184" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="198.51.100.10" id="185" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="198.51.100.20" id="186" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="198.51.100.53" id="187" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.37" target="203.0.113.44" id="188" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.2" id="189" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.3" id="190" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.4" id="191" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.43" id="192" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.44" id="193" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.6" id="194" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="192.168.50.8" id="195" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="198.51.100.10" id="196" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="198.51.100.20" id="197" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="198.51.100.53" id="198" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.38" target="203.0.113.44" id="199" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.2" id="200" weight="12">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.27" id="201" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.3" id="202" weight="14">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.31" id="203" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.4" id="204" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.59" id="205" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="192.168.50.6" id="206" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="198.51.100.10" id="207" weight="15">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="198.51.100.20" id="208" weight="16">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="198.51.100.53" id="209" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.39" target="203.0.113.44" id="210" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="192.168.50.2" id="211" weight="10">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="192.168.50.3" id="212" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="192.168.50.4" id="213" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="192.168.50.50" id="214" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="192.168.50.6" id="215" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="198.51.100.10" id="216" weight="14">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="198.51.100.20" id="217" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="198.51.100.53" id="218" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.40" target="203.0.113.44" id="219" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="192.168.50.2" id="220" weight="14">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="192.168.50.3" id="221" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="192.168.50.4" id="222" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="192.168.50.6" id="223" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="198.51.100.10" id="224" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="198.51.100.20" id="225" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="198.51.100.53" id="226" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.41" target="203.0.113.44" id="227" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="192.168.50.2" id="228" weight="18">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="192.168.50.3" id="229" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="192.168.50.4" id="230" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="192.168.50.6" id="231" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="192.168.50.7" id="232" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="192.168.50.9" id="233" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="198.51.100.10" id="234" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="198.51.100.20" id="235" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.42" target="203.0.113.44" id="236" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="192.168.50.2" id="237" weight="15">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="192.168.50.3" id="238" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="192.168.50.4" id="239" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="192.168.50.41" id="240" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="192.168.50.6" id="241" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="192.168.50.7" id="242" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="198.51.100.10" id="243" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="198.51.100.20" id="244" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="198.51.100.53" id="245" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.43" target="203.0.113.44" id="246" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.2" id="247" weight="4">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.3" id="248" weight="18">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.4" id="249" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.42" id="250" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.6" id="251" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.7" id="252" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="192.168.50.9" id="253" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="198.51.100.10" id="254" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="198.51.100.20" id="255" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="198.51.100.53" id="256" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.44" target="203.0.113.44" id="257" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="192.168.50.2" id="258" weight="14">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="192.168.50.29" id="259" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="192.168.50.3" id="260" weight="16">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="192.168.50.4" id="261" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="192.168.50.6" id="262" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="192.168.50.7" id="263" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="198.51.100.10" id="264" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="198.51.100.20" id="265" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="198.51.100.53" id="266" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.45" target="203.0.113.44" id="267" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.2" id="268" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.3" id="269" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.4" id="270" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.43" id="271" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.6" id="272" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.7" id="273" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.74" id="274" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.76" id="275" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="192.168.50.9" id="276" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="198.51.100.10" id="277" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="198.51.100.20" id="278" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="198.51.100.53" id="279" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.46" target="203.0.113.44" id="280" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.2" id="281" weight="16">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.3" id="282" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.4" id="283" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.59" id="284" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.6" id="285" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.7" id="286" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="192.168.50.8" id="287" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="198.51.100.10" id="288" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="198.51.100.20" id="289" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="198.51.100.53" id="290" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.47" target="203.0.113.44" id="291" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="192.168.50.2" id="292" weight="6">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="192.168.50.3" id="293" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="192.168.50.38" id="294" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="192.168.50.4" id="295" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="192.168.50.5" id="296" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="192.168.50.6" id="297" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="198.51.100.10" id="298" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="198.51.100.20" id="299" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.48" target="203.0.113.44" id="300" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="192.168.50.2" id="301" weight="5">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="192.168.50.3" id="302" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="192.168.50.4" id="303" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="192.168.50.42" id="304" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="192.168.50.51" id="305" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="192.168.50.6" id="306" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="198.51.100.10" id="307" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="198.51.100.20" id="308" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="198.51.100.53" id="309" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.49" target="203.0.113.44" id="310" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.2" id="311" weight="10">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.27" id="312" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.3" id="313" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.4" id="314" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.5" id="315" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.6" id="316" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.7" id="317" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.76" id="318" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="192.168.50.9" id="319" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="198.51.100.10" id="320" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="198.51.100.20" id="321" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="198.51.100.53" id="322" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.50" target="203.0.113.44" id="323" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.2" id="324" weight="21">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.3" id="325" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.31" id="326" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.34" id="327" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.4" id="328" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.42" id="329" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.55" id="330" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.57" id="331" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.6" id="332" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.8" id="333" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="192.168.50.9" id="334" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="198.51.100.10" id="335" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="198.51.100.20" id="336" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.51" target="203.0.113.44" id="337" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="192.168.50.2" id="338" weight="20">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="192.168.50.3" id="339" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="192.168.50.4" id="340" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="192.168.50.6" id="341" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="192.168.50.72" id="342" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="198.51.100.10" id="343" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="198.51.100.20" id="344" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="198.51.100.53" id="345" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.52" target="203.0.113.44" id="346" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="192.168.50.2" id="347" weight="12">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="192.168.50.3" id="348" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="192.168.50.4" id="349" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="192.168.50.5" id="350" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="192.168.50.6" id="351" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="192.168.50.9" id="352" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="198.51.100.10" id="353" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="198.51.100.20" id="354" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="198.51.100.53" id="355" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.53" target="203.0.113.44" id="356" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.2" id="357" weight="12">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.3" id="358" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.4" id="359" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.5" id="360" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.6" id="361" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.7" id="362" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.70" id="363" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="192.168.50.74" id="364" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="198.51.100.10" id="365" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="198.51.100.20" id="366" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="198.51.100.53" id="367" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.54" target="203.0.113.44" id="368" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.2" id="369" weight="11">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.3" id="370" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.33" id="371" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.4" id="372" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.5" id="373" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.53" id="374" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.57" id="375" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.6" id="376" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="192.168.50.9" id="377" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="198.51.100.10" id="378" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="198.51.100.20" id="379" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="198.51.100.53" id="380" weight="4">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.55" target="203.0.113.44" id="381" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.2" id="382" weight="15">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.22" id="383" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.3" id="384" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.4" id="385" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.45" id="386" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.5" id="387" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.6" id="388" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="192.168.50.7" id="389" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="198.51.100.10" id="390" weight="13">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="198.51.100.20" id="391" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.56" target="203.0.113.44" id="392" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.2" id="393" weight="12">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.3" id="394" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.30" id="395" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.4" id="396" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.5" id="397" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.50" id="398" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.6" id="399" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="192.168.50.8" id="400" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="198.51.100.10" id="401" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="198.51.100.20" id="402" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="198.51.100.53" id="403" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.57" target="203.0.113.44" id="404" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.2" id="405" weight="15">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.3" id="406" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.4" id="407" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.59" id="408" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.6" id="409" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.7" id="410" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.8" id="411" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="192.168.50.9" id="412" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="198.51.100.10" id="413" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="198.51.100.20" id="414" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="198.51.100.53" id="415" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.58" target="203.0.113.44" id="416" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="192.168.50.2" id="417" weight="13">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="192.168.50.3" id="418" weight="18">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="192.168.50.4" id="419" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="192.168.50.6" id="420" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="192.168.50.9" id="421" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="198.51.100.10" id="422" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="198.51.100.20" id="423" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="198.51.100.53" id="424" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.59" target="203.0.113.44" id="425" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="8" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="192.168.50.2" id="426" weight="16">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="192.168.50.25" id="427" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="192.168.50.3" id="428" weight="11">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="192.168.50.6" id="429" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="192.168.50.7" id="430" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="192.168.50.8" id="431" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="198.51.100.10" id="432" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="198.51.100.20" id="433" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="198.51.100.53" id="434" weight="3">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.70" target="203.0.113.44" id="435" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.2" id="436" weight="13">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.3" id="437" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.36" id="438" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.4" id="439" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.49" id="440" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.5" id="441" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.6" id="442" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="192.168.50.70" id="443" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="198.51.100.10" id="444" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="198.51.100.20" id="445" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="198.51.100.53" id="446" weight="4">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.71" target="203.0.113.44" id="447" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.2" id="448" weight="11">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.25" id="449" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.3" id="450" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.4" id="451" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.5" id="452" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.6" id="453" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.7" id="454" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="192.168.50.8" id="455" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="198.51.100.10" id="456" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="198.51.100.20" id="457" weight="8">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.72" target="203.0.113.44" id="458" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="192.168.50.2" id="459" weight="14">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="192.168.50.3" id="460" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="192.168.50.4" id="461" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="192.168.50.6" id="462" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="192.168.50.7" id="463" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="192.168.50.79" id="464" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="198.51.100.10" id="465" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="198.51.100.20" id="466" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="198.51.100.53" id="467" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.73" target="203.0.113.44" id="468" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="192.168.50.2" id="469" weight="11">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="192.168.50.3" id="470" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="192.168.50.38" id="471" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="192.168.50.4" id="472" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="993" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="192.168.50.6" id="473" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="192.168.50.72" id="474" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="198.51.100.10" id="475" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="198.51.100.20" id="476" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="198.51.100.53" id="477" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.74" target="203.0.113.44" id="478" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="192.168.50.2" id="479" weight="18">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="192.168.50.22" id="480" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="192.168.50.3" id="481" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="192.168.50.4" id="482" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="192.168.50.6" id="483" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="192.168.50.8" id="484" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="198.51.100.10" id="485" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="198.51.100.20" id="486" weight="16">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="198.51.100.53" id="487" weight="1">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.75" target="203.0.113.44" id="488" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="192.168.50.2" id="489" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="192.168.50.3" id="490" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="192.168.50.4" id="491" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="192.168.50.6" id="492" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="192.168.50.7" id="493" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="198.51.100.10" id="494" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="198.51.100.20" id="495" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="198.51.100.53" id="496" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.76" target="203.0.113.44" id="497" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.2" id="498" weight="10">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.3" id="499" weight="12">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.39" id="500" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.4" id="501" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="587" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.49" id="502" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.5" id="503" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="192.168.50.6" id="504" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="198.51.100.10" id="505" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="198.51.100.20" id="506" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="198.51.100.53" id="507" weight="2">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.77" target="203.0.113.44" id="508" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.2" id="509" weight="8">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.28" id="510" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.3" id="511" weight="10">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.4" id="512" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.43" id="513" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.44" id="514" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.5" id="515" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="192.168.50.6" id="516" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="198.51.100.10" id="517" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="198.51.100.20" id="518" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.78" target="203.0.113.44" id="519" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.2" id="520" weight="6">
+        <attvalues>
+          <attvalue for="2" value="UDP" />
+          <attvalue for="3" value="53" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.22" id="521" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.3" id="522" weight="15">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.4" id="523" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="25" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.5" id="524" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.53" id="525" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.59" id="526" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="192.168.50.6" id="527" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="198.51.100.10" id="528" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="198.51.100.20" id="529" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="0" />
+        </attvalues>
+      </edge>
+      <edge source="192.168.50.79" target="203.0.113.44" id="530" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.2" id="531" weight="14">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="14" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.20" id="532" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.21" id="533" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.22" id="534" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.23" id="535" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.24" id="536" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.25" id="537" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.26" id="538" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.27" id="539" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.28" id="540" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.29" id="541" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.3" id="542" weight="14">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="14" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.30" id="543" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.31" id="544" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.32" id="545" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.33" id="546" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.34" id="547" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.35" id="548" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.36" id="549" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.37" id="550" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.38" id="551" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.39" id="552" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.4" id="553" weight="19">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="19" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.40" id="554" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.41" id="555" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.42" id="556" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.44" id="557" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.45" id="558" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.46" id="559" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.47" id="560" weight="7">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="7" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.48" id="561" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.49" id="562" weight="9">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="9" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.5" id="563" weight="23">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="23" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.50" id="564" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.51" id="565" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.52" id="566" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.53" id="567" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="445" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.54" id="568" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.55" id="569" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.56" id="570" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.57" id="571" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.58" id="572" weight="1">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="443" />
+          <attvalue for="4" value="1" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.59" id="573" weight="5">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="5" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.6" id="574" weight="14">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="14" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.7" id="575" weight="19">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="19" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.70" id="576" weight="4">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="4" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.71" id="577" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.72" id="578" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.73" id="579" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.74" id="580" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.75" id="581" weight="2">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="2" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.76" id="582" weight="6">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="6" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.77" id="583" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.78" id="584" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.79" id="585" weight="3">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="3389" />
+          <attvalue for="4" value="3" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.8" id="586" weight="15">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="15" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.25" target="192.168.50.9" id="587" weight="17">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="22" />
+          <attvalue for="4" value="17" />
+        </attvalues>
+      </edge>
+      <edge source="203.0.113.77" target="192.168.50.3" id="588" weight="160">
+        <attvalues>
+          <attvalue for="2" value="TCP" />
+          <attvalue for="3" value="80" />
+          <attvalue for="4" value="160" />
+        </attvalues>
+      </edge>
+    </edges>
+  </graph>
+</gexf>

@@ -1,0 +1,11 @@
+*.pcap
+*.pcapng
+*.key
+*.pem
+*.conf
+.env
+credentials*
+private*
+__pycache__/
+.DS_Store
+

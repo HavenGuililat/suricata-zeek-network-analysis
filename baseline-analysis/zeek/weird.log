@@ -1,0 +1,11 @@
+#separator \x09
+#set_separator	,
+#empty_field	(empty)
+#unset_field	-
+#path	weird
+#open	2026-10-28-18-32-16
+#fields	ts	uid	id.orig_h	id.orig_p	id.resp_h	id.resp_p	name	addl	notice	peer	source
+#types	time	string	addr	port	addr	port	string	string	bool	string	string
+1792763888.452577	CuMas03by1Br5vZKSi	198.51.100.2	11837	192.0.2.26	22	TCP_ack_underflow_or_misorder	-	F	zeek	TCP
+1792764122.599606	C6YmCbm1iLMld792j	192.0.2.26	34052	8.8.8.8	53	SYN_with_data	-	F	zeek	TCP
+#close	2026-10-28-18-32-16

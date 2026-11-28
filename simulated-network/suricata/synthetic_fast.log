@@ -1,0 +1,890 @@
+11/05/2026-14:00:23.332000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.58:56922 -> 192.168.50.3:80
+11/05/2026-14:00:35.186000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49471 -> 192.168.50.76:443
+11/05/2026-14:00:39.422000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.24:34638 -> 198.51.100.53:53
+11/05/2026-14:01:26.704000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.39:51018 -> 203.0.113.44:443
+11/05/2026-14:01:49.291000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.25:36059 -> 203.0.113.44:443
+11/05/2026-14:02:21.023000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48222 -> 192.168.50.3:80
+11/05/2026-14:02:39.492000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49638 -> 192.168.50.5:443
+11/05/2026-14:02:47.439000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.74:34967 -> 198.51.100.53:53
+11/05/2026-14:03:52.058000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.57:36666 -> 198.51.100.53:53
+11/05/2026-14:05:08.871000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.47:59804 -> 198.51.100.53:53
+11/05/2026-14:05:50.961000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:36809 -> 192.168.50.3:80
+11/05/2026-14:06:01.036000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.47:60999 -> 203.0.113.44:443
+11/05/2026-14:07:03.424000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.29:46651 -> 203.0.113.44:443
+11/05/2026-14:07:26.080000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54500 -> 192.168.50.22:3389
+11/05/2026-14:07:39.824000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.31:36497 -> 192.168.50.46:445
+11/05/2026-14:08:44.782000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.28:54591 -> 198.51.100.53:53
+11/05/2026-14:08:45.938000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.44:42793 -> 192.168.50.3:80
+11/05/2026-14:08:46.373000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38297 -> 192.168.50.3:80
+11/05/2026-14:08:50.618000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:42984 -> 192.168.50.2:22
+11/05/2026-14:09:17.275000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:64074 -> 192.168.50.3:22
+11/05/2026-14:09:38.378000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49130 -> 192.168.50.49:445
+11/05/2026-14:09:43.374000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55921 -> 192.168.50.3:80
+11/05/2026-14:11:36.232000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:56944 -> 192.168.50.4:22
+11/05/2026-14:11:52.212000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:60609 -> 192.168.50.50:445
+11/05/2026-14:12:59.562000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.24:63698 -> 192.168.50.3:80
+11/05/2026-14:13:32.008000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52572 -> 192.168.50.29:80
+11/05/2026-14:13:43.467000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.26:46531 -> 192.168.50.3:80
+11/05/2026-14:13:53.789000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:62874 -> 192.168.50.48:22
+11/05/2026-14:14:41.733000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.44:44025 -> 192.168.50.3:80
+11/05/2026-14:15:10.406000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:56202 -> 192.168.50.3:80
+11/05/2026-14:16:04.188000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.46:44143 -> 203.0.113.44:443
+11/05/2026-14:16:31.334000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.56:60031 -> 192.168.50.22:445
+11/05/2026-14:16:42.000000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:45458 -> 192.168.50.3:80
+11/05/2026-14:16:45.266000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.78:38763 -> 203.0.113.44:443
+11/05/2026-14:16:47.457000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:64997 -> 192.168.50.3:80
+11/05/2026-14:17:24.385000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.52:65105 -> 203.0.113.44:443
+11/05/2026-14:17:25.056000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34618 -> 192.168.50.8:22
+11/05/2026-14:17:53.703000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.23:48344 -> 192.168.50.40:445
+11/05/2026-14:19:04.029000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44111 -> 192.168.50.3:80
+11/05/2026-14:20:30.145000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:64197 -> 192.168.50.8:22
+11/05/2026-14:20:37.926000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45040 -> 192.168.50.35:445
+11/05/2026-14:21:36.931000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:51343 -> 192.168.50.3:80
+11/05/2026-14:22:18.672000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.27:42332 -> 198.51.100.53:53
+11/05/2026-14:23:49.793000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.70:38183 -> 198.51.100.53:53
+11/05/2026-14:24:14.152000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:36520 -> 192.168.50.3:80
+11/05/2026-14:24:40.506000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.71:44655 -> 198.51.100.53:53
+11/05/2026-14:25:36.929000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.79:64268 -> 203.0.113.44:443
+11/05/2026-14:26:19.744000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:56756 -> 192.168.50.5:22
+11/05/2026-14:26:36.657000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.34:37365 -> 192.168.50.58:445
+11/05/2026-14:26:36.970000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.29:53134 -> 203.0.113.44:443
+11/05/2026-14:26:39.543000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.72:58633 -> 203.0.113.44:443
+11/05/2026-14:27:53.065000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63814 -> 192.168.50.3:80
+11/05/2026-14:28:16.869000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45662 -> 192.168.50.53:445
+11/05/2026-14:28:29.564000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35130 -> 192.168.50.47:80
+11/05/2026-14:28:32.024000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:50173 -> 192.168.50.3:80
+11/05/2026-14:29:23.003000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42859 -> 192.168.50.48:80
+11/05/2026-14:29:38.785000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:65365 -> 192.168.50.22:80
+11/05/2026-14:30:35.453000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.70:41792 -> 192.168.50.25:445
+11/05/2026-14:30:54.237000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.59:50463 -> 203.0.113.44:443
+11/05/2026-14:31:11.891000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:50841 -> 192.168.50.38:80
+11/05/2026-14:31:34.027000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40333 -> 192.168.50.51:80
+11/05/2026-14:31:45.626000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:46239 -> 192.168.50.4:22
+11/05/2026-14:33:28.567000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.54:49494 -> 192.168.50.74:445
+11/05/2026-14:33:31.098000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:65286 -> 192.168.50.2:22
+11/05/2026-14:33:53.808000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:57252 -> 192.168.50.4:22
+11/05/2026-14:34:21.998000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:38556 -> 192.168.50.9:22
+11/05/2026-14:34:23.402000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.46:52346 -> 198.51.100.53:53
+11/05/2026-14:35:26.171000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.31:41076 -> 203.0.113.44:443
+11/05/2026-14:36:26.128000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55072 -> 192.168.50.3:80
+11/05/2026-14:36:36.745000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:50926 -> 192.168.50.38:80
+11/05/2026-14:36:50.454000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52505 -> 192.168.50.52:22
+11/05/2026-14:37:16.724000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.23:33500 -> 192.168.50.36:445
+11/05/2026-14:37:33.715000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.23:34869 -> 198.51.100.53:53
+11/05/2026-14:37:38.025000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.41:55341 -> 203.0.113.44:443
+11/05/2026-14:37:58.119000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.47:43832 -> 198.51.100.53:53
+11/05/2026-14:39:14.127000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.47:37538 -> 203.0.113.44:443
+11/05/2026-14:39:37.481000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55641 -> 192.168.50.3:80
+11/05/2026-14:40:14.724000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.27:40477 -> 203.0.113.44:443
+11/05/2026-14:40:46.093000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.71:54263 -> 203.0.113.44:443
+11/05/2026-14:41:15.433000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:43670 -> 192.168.50.3:80
+11/05/2026-14:41:17.958000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:57932 -> 192.168.50.3:80
+11/05/2026-14:41:45.338000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.20:41499 -> 198.51.100.53:53
+11/05/2026-14:42:42.429000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:60769 -> 192.168.50.3:80
+11/05/2026-14:43:00.424000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.75:60812 -> 192.168.50.3:80
+11/05/2026-14:44:09.247000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:60895 -> 192.168.50.2:22
+11/05/2026-14:44:40.852000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.76:65294 -> 203.0.113.44:443
+11/05/2026-14:44:58.370000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58709 -> 192.168.50.7:22
+11/05/2026-14:45:01.010000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.29:47216 -> 203.0.113.44:443
+11/05/2026-14:45:09.023000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:34862 -> 192.168.50.3:80
+11/05/2026-14:46:27.923000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57093 -> 192.168.50.54:443
+11/05/2026-14:47:15.571000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54190 -> 192.168.50.54:3389
+11/05/2026-14:47:45.492000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:50511 -> 192.168.50.3:80
+11/05/2026-14:48:15.715000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:57133 -> 192.168.50.3:80
+11/05/2026-14:48:53.834000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:33078 -> 192.168.50.3:80
+11/05/2026-14:49:53.812000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.29:39451 -> 192.168.50.40:445
+11/05/2026-14:50:02.055000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:49856 -> 192.168.50.3:80
+11/05/2026-14:52:24.731000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47924 -> 192.168.50.5:80
+11/05/2026-14:52:44.911000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.42:59066 -> 203.0.113.44:443
+11/05/2026-14:52:47.803000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.79:33252 -> 203.0.113.44:443
+11/05/2026-14:54:04.536000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:49374 -> 192.168.50.7:22
+11/05/2026-14:56:04.869000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46092 -> 192.168.50.20:445
+11/05/2026-14:56:15.834000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:65415 -> 192.168.50.55:443
+11/05/2026-14:56:51.001000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.39:49805 -> 198.51.100.53:53
+11/05/2026-14:57:32.626000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.56:57138 -> 203.0.113.44:443
+11/05/2026-14:57:33.653000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49542 -> 192.168.50.72:22
+11/05/2026-14:58:27.414000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.73:41012 -> 198.51.100.53:53
+11/05/2026-14:58:43.036000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.29:63832 -> 192.168.50.3:80
+11/05/2026-14:58:49.555000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:44483 -> 192.168.50.29:22
+11/05/2026-14:59:21.812000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.52:44054 -> 192.168.50.72:445
+11/05/2026-14:59:25.580000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.34:37657 -> 192.168.50.48:445
+11/05/2026-15:00:52.078000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52113 -> 192.168.50.73:22
+11/05/2026-15:02:18.260000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55345 -> 192.168.50.3:80
+11/05/2026-15:03:22.198000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43071 -> 192.168.50.7:22
+11/05/2026-15:04:05.356000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63883 -> 192.168.50.3:80
+11/05/2026-15:04:35.330000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:41104 -> 192.168.50.3:80
+11/05/2026-15:05:22.202000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34909 -> 192.168.50.24:445
+11/05/2026-15:06:12.084000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.58:42160 -> 192.168.50.3:80
+11/05/2026-15:06:26.735000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.22:47620 -> 198.51.100.53:53
+11/05/2026-15:06:52.415000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.74:41209 -> 203.0.113.44:443
+11/05/2026-15:07:01.281000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:47262 -> 192.168.50.4:22
+11/05/2026-15:08:10.125000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36853 -> 192.168.50.27:22
+11/05/2026-15:09:37.781000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:53188 -> 192.168.50.5:22
+11/05/2026-15:10:41.282000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:54649 -> 192.168.50.3:80
+11/05/2026-15:10:57.284000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:41377 -> 192.168.50.3:80
+11/05/2026-15:11:30.742000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.36:37135 -> 203.0.113.44:443
+11/05/2026-15:11:35.316000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51136 -> 192.168.50.78:80
+11/05/2026-15:11:35.991000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:46063 -> 192.168.50.3:80
+11/05/2026-15:12:46.131000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.28:56985 -> 198.51.100.53:53
+11/05/2026-15:12:50.265000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42066 -> 192.168.50.49:80
+11/05/2026-15:13:32.144000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.38:33427 -> 203.0.113.44:443
+11/05/2026-15:13:58.599000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:35177 -> 192.168.50.7:22
+11/05/2026-15:14:05.556000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39791 -> 192.168.50.3:80
+11/05/2026-15:14:21.972000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:41017 -> 192.168.50.5:22
+11/05/2026-15:14:35.447000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.73:49166 -> 203.0.113.44:443
+11/05/2026-15:14:48.434000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.72:64588 -> 192.168.50.3:80
+11/05/2026-15:15:27.550000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45575 -> 192.168.50.24:445
+11/05/2026-15:15:32.331000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.24:34772 -> 203.0.113.44:443
+11/05/2026-15:15:38.667000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:62002 -> 192.168.50.3:80
+11/05/2026-15:15:41.323000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.43:41046 -> 203.0.113.44:443
+11/05/2026-15:16:05.138000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:32884 -> 192.168.50.27:80
+11/05/2026-15:16:05.879000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.45:58344 -> 192.168.50.29:445
+11/05/2026-15:16:31.673000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:46808 -> 192.168.50.8:22
+11/05/2026-15:16:42.680000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.32:38206 -> 203.0.113.44:443
+11/05/2026-15:16:48.021000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:39790 -> 192.168.50.31:3389
+11/05/2026-15:16:48.039000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57495 -> 192.168.50.46:80
+11/05/2026-15:17:10.030000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:37966 -> 192.168.50.3:80
+11/05/2026-15:18:07.696000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:58736 -> 192.168.50.3:80
+11/05/2026-15:19:24.355000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39917 -> 192.168.50.3:80
+11/05/2026-15:20:14.918000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63421 -> 192.168.50.3:80
+11/05/2026-15:20:33.230000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.53:50053 -> 198.51.100.53:53
+11/05/2026-15:21:29.317000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45051 -> 192.168.50.46:3389
+11/05/2026-15:21:32.778000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:35305 -> 192.168.50.5:22
+11/05/2026-15:21:33.979000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48367 -> 192.168.50.3:80
+11/05/2026-15:21:45.922000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.56:57902 -> 192.168.50.3:80
+11/05/2026-15:23:43.459000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:52826 -> 192.168.50.3:80
+11/05/2026-15:23:52.983000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48621 -> 192.168.50.3:80
+11/05/2026-15:24:03.724000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43116 -> 192.168.50.28:3389
+11/05/2026-15:24:35.129000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34681 -> 192.168.50.3:22
+11/05/2026-15:24:54.690000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.45:55493 -> 198.51.100.53:53
+11/05/2026-15:25:01.592000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43474 -> 192.168.50.30:80
+11/05/2026-15:25:47.878000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49736 -> 192.168.50.32:443
+11/05/2026-15:26:10.560000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63851 -> 192.168.50.3:80
+11/05/2026-15:26:17.138000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43352 -> 192.168.50.2:22
+11/05/2026-15:27:16.086000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:64677 -> 192.168.50.76:443
+11/05/2026-15:27:20.815000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:44273 -> 192.168.50.52:3389
+11/05/2026-15:27:32.016000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.37:55349 -> 198.51.100.53:53
+11/05/2026-15:29:15.049000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.28:65214 -> 203.0.113.44:443
+11/05/2026-15:29:15.259000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.49:63608 -> 198.51.100.53:53
+11/05/2026-15:30:11.824000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54382 -> 192.168.50.34:445
+11/05/2026-15:30:35.685000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:60232 -> 192.168.50.25:445
+11/05/2026-15:31:00.848000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.71:38310 -> 198.51.100.53:53
+11/05/2026-15:32:02.252000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.50:59741 -> 198.51.100.53:53
+11/05/2026-15:32:44.430000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.48:54844 -> 203.0.113.44:443
+11/05/2026-15:33:27.569000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.28:43500 -> 192.168.50.49:445
+11/05/2026-15:33:39.310000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.20:62869 -> 198.51.100.53:53
+11/05/2026-15:33:41.444000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.30:37117 -> 203.0.113.44:443
+11/05/2026-15:33:42.274000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:60229 -> 192.168.50.3:80
+11/05/2026-15:33:54.077000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.41:56820 -> 192.168.50.3:80
+11/05/2026-15:34:07.472000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.32:60289 -> 203.0.113.44:443
+11/05/2026-15:34:40.668000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43430 -> 192.168.50.36:443
+11/05/2026-15:34:43.883000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:45463 -> 192.168.50.3:80
+11/05/2026-15:35:06.172000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49454 -> 192.168.50.37:445
+11/05/2026-15:35:37.971000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:38527 -> 192.168.50.37:445
+11/05/2026-15:35:46.147000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:65296 -> 192.168.50.3:80
+11/05/2026-15:36:40.254000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35142 -> 192.168.50.23:80
+11/05/2026-15:36:47.107000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.25:41861 -> 192.168.50.3:80
+11/05/2026-15:36:58.181000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.28:36357 -> 198.51.100.53:53
+11/05/2026-15:37:17.810000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53799 -> 192.168.50.20:22
+11/05/2026-15:37:54.858000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34248 -> 192.168.50.9:22
+11/05/2026-15:38:28.823000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:61652 -> 192.168.50.3:80
+11/05/2026-15:38:44.736000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.40:44657 -> 192.168.50.3:80
+11/05/2026-15:38:49.840000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52913 -> 192.168.50.73:3389
+11/05/2026-15:39:44.114000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.55:63247 -> 198.51.100.53:53
+11/05/2026-15:40:20.120000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.73:50784 -> 192.168.50.3:80
+11/05/2026-15:40:26.217000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53213 -> 192.168.50.49:443
+11/05/2026-15:40:29.400000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.35:48325 -> 203.0.113.44:443
+11/05/2026-15:40:31.648000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.23:65378 -> 192.168.50.3:80
+11/05/2026-15:40:53.849000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:33050 -> 192.168.50.3:80
+11/05/2026-15:42:07.660000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43910 -> 192.168.50.22:443
+11/05/2026-15:42:21.690000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63537 -> 192.168.50.49:445
+11/05/2026-15:43:10.308000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34142 -> 192.168.50.79:80
+11/05/2026-15:43:30.338000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.48:53003 -> 203.0.113.44:443
+11/05/2026-15:43:41.219000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.44:57829 -> 198.51.100.53:53
+11/05/2026-15:44:04.909000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.74:50076 -> 192.168.50.3:80
+11/05/2026-15:44:46.399000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.57:59157 -> 198.51.100.53:53
+11/05/2026-15:44:51.240000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.47:63240 -> 192.168.50.59:445
+11/05/2026-15:45:06.147000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34724 -> 192.168.50.26:3389
+11/05/2026-15:45:30.966000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:40286 -> 192.168.50.8:22
+11/05/2026-15:46:41.342000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.32:53772 -> 192.168.50.3:80
+11/05/2026-15:47:08.961000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:39554 -> 192.168.50.72:22
+11/05/2026-15:47:51.705000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:50019 -> 192.168.50.8:443
+11/05/2026-15:47:53.665000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54649 -> 192.168.50.44:443
+11/05/2026-15:48:40.287000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:57876 -> 192.168.50.3:80
+11/05/2026-15:51:09.327000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.43:57207 -> 198.51.100.53:53
+11/05/2026-15:51:39.029000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:50676 -> 192.168.50.7:22
+11/05/2026-15:52:03.289000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:59420 -> 192.168.50.3:80
+11/05/2026-15:52:19.254000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44701 -> 192.168.50.3:80
+11/05/2026-15:53:25.823000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.59:51323 -> 203.0.113.44:443
+11/05/2026-15:54:18.258000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34841 -> 192.168.50.4:22
+11/05/2026-15:54:27.755000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.31:35247 -> 192.168.50.3:80
+11/05/2026-15:55:09.684000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40160 -> 192.168.50.48:80
+11/05/2026-15:56:12.034000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.31:61720 -> 192.168.50.77:445
+11/05/2026-15:57:02.083000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:37851 -> 192.168.50.22:80
+11/05/2026-16:01:12.799000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.55:40842 -> 198.51.100.53:53
+11/05/2026-16:01:44.345000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.79:58526 -> 192.168.50.59:445
+11/05/2026-16:02:42.890000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.58:50131 -> 203.0.113.44:443
+11/05/2026-16:03:01.663000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:54767 -> 192.168.50.3:22
+11/05/2026-16:04:02.956000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.50:38119 -> 192.168.50.27:445
+11/05/2026-16:04:03.517000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.32:53968 -> 198.51.100.53:53
+11/05/2026-16:04:42.074000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:49311 -> 192.168.50.3:80
+11/05/2026-16:05:00.244000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40128 -> 192.168.50.31:3389
+11/05/2026-16:06:14.385000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.27:42580 -> 203.0.113.44:443
+11/05/2026-16:06:26.080000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.40:37581 -> 203.0.113.44:443
+11/05/2026-16:06:31.922000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54512 -> 192.168.50.47:22
+11/05/2026-16:06:36.035000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42473 -> 192.168.50.8:443
+11/05/2026-16:06:43.914000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36209 -> 192.168.50.39:445
+11/05/2026-16:07:22.018000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:61344 -> 192.168.50.74:22
+11/05/2026-16:08:04.941000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.47:47912 -> 198.51.100.53:53
+11/05/2026-16:08:44.054000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.27:35565 -> 192.168.50.53:445
+11/05/2026-16:10:34.333000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.55:62949 -> 203.0.113.44:443
+11/05/2026-16:10:39.135000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:39494 -> 192.168.50.5:22
+11/05/2026-16:10:43.537000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:51219 -> 192.168.50.3:80
+11/05/2026-16:11:08.780000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.24:34048 -> 203.0.113.44:443
+11/05/2026-16:11:47.093000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:58272 -> 192.168.50.3:80
+11/05/2026-16:12:04.458000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:45863 -> 192.168.50.8:22
+11/05/2026-16:12:26.083000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:62607 -> 192.168.50.3:80
+11/05/2026-16:12:41.109000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:42986 -> 192.168.50.4:22
+11/05/2026-16:13:06.736000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52135 -> 192.168.50.9:3389
+11/05/2026-16:13:25.314000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.71:54967 -> 192.168.50.3:80
+11/05/2026-16:13:26.911000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43075 -> 192.168.50.7:22
+11/05/2026-16:14:21.727000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.33:35581 -> 192.168.50.3:80
+11/05/2026-16:15:11.024000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:51377 -> 192.168.50.2:22
+11/05/2026-16:16:17.410000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.77:44373 -> 192.168.50.3:80
+11/05/2026-16:17:12.921000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.42:44605 -> 203.0.113.44:443
+11/05/2026-16:18:13.687000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.74:58738 -> 198.51.100.53:53
+11/05/2026-16:18:27.074000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:33972 -> 192.168.50.6:22
+11/05/2026-16:19:46.741000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:52818 -> 192.168.50.6:22
+11/05/2026-16:20:42.089000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:40086 -> 192.168.50.7:22
+11/05/2026-16:21:26.058000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.41:57879 -> 198.51.100.53:53
+11/05/2026-16:22:27.611000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:42465 -> 192.168.50.3:22
+11/05/2026-16:23:54.642000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:43097 -> 192.168.50.3:80
+11/05/2026-16:23:55.497000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.52:55849 -> 203.0.113.44:443
+11/05/2026-16:25:38.347000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.22:43982 -> 192.168.50.70:445
+11/05/2026-16:26:35.220000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.20:45243 -> 203.0.113.44:443
+11/05/2026-16:26:58.158000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:56525 -> 192.168.50.3:22
+11/05/2026-16:26:59.651000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.21:33442 -> 203.0.113.44:443
+11/05/2026-16:27:26.064000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.40:51625 -> 198.51.100.53:53
+11/05/2026-16:27:42.546000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.73:33418 -> 203.0.113.44:443
+11/05/2026-16:27:43.665000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53207 -> 192.168.50.4:445
+11/05/2026-16:27:46.886000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:36412 -> 192.168.50.3:80
+11/05/2026-16:28:36.875000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.71:58885 -> 192.168.50.36:445
+11/05/2026-16:28:51.026000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:33348 -> 192.168.50.3:80
+11/05/2026-16:29:41.803000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.48:39991 -> 192.168.50.3:80
+11/05/2026-16:29:58.814000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34945 -> 192.168.50.9:22
+11/05/2026-16:31:03.466000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.30:55491 -> 192.168.50.38:445
+11/05/2026-16:31:49.429000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.73:57559 -> 192.168.50.3:80
+11/05/2026-16:31:50.659000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.48:37534 -> 203.0.113.44:443
+11/05/2026-16:32:23.329000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:49462 -> 192.168.50.4:22
+11/05/2026-16:34:05.831000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.58:65147 -> 203.0.113.44:443
+11/05/2026-16:34:14.010000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.71:47528 -> 203.0.113.44:443
+11/05/2026-16:34:35.199000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.49:43314 -> 198.51.100.53:53
+11/05/2026-16:35:23.712000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:49403 -> 192.168.50.4:22
+11/05/2026-16:35:36.225000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51400 -> 192.168.50.56:80
+11/05/2026-16:35:57.785000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.39:44333 -> 192.168.50.59:445
+11/05/2026-16:36:33.217000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.51:37847 -> 192.168.50.57:445
+11/05/2026-16:37:01.829000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33621 -> 192.168.50.41:22
+11/05/2026-16:37:22.419000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.55:59955 -> 198.51.100.53:53
+11/05/2026-16:39:07.402000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.23:33824 -> 198.51.100.53:53
+11/05/2026-16:40:13.145000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.48:65057 -> 192.168.50.38:445
+11/05/2026-16:40:50.818000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40714 -> 192.168.50.49:443
+11/05/2026-16:42:02.374000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:50348 -> 192.168.50.4:22
+11/05/2026-16:42:07.667000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34948 -> 192.168.50.6:22
+11/05/2026-16:42:42.188000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.35:60576 -> 203.0.113.44:443
+11/05/2026-16:44:00.986000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53474 -> 192.168.50.35:443
+11/05/2026-16:44:03.869000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.45:55350 -> 203.0.113.44:443
+11/05/2026-16:44:17.495000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:52733 -> 192.168.50.3:80
+11/05/2026-16:44:21.477000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58140 -> 192.168.50.9:22
+11/05/2026-16:44:27.468000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:51366 -> 192.168.50.3:80
+11/05/2026-16:45:43.180000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:41081 -> 192.168.50.3:80
+11/05/2026-16:47:00.712000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:65446 -> 192.168.50.9:22
+11/05/2026-16:47:08.081000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:46719 -> 192.168.50.3:80
+11/05/2026-16:47:26.890000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34187 -> 192.168.50.31:22
+11/05/2026-16:48:39.964000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.37:57088 -> 203.0.113.44:443
+11/05/2026-16:49:45.439000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.41:39238 -> 198.51.100.53:53
+11/05/2026-16:49:55.537000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.79:54196 -> 203.0.113.44:443
+11/05/2026-16:50:04.316000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:59716 -> 192.168.50.3:80
+11/05/2026-16:50:45.791000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.75:51930 -> 192.168.50.22:445
+11/05/2026-16:50:46.334000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:41092 -> 192.168.50.47:445
+11/05/2026-16:50:50.989000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.43:43404 -> 192.168.50.3:80
+11/05/2026-16:51:13.227000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:42156 -> 192.168.50.3:80
+11/05/2026-16:53:00.111000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47103 -> 192.168.50.37:443
+11/05/2026-16:53:16.717000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:49492 -> 192.168.50.5:22
+11/05/2026-16:53:27.966000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.59:36870 -> 198.51.100.53:53
+11/05/2026-16:54:25.147000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:39391 -> 192.168.50.20:3389
+11/05/2026-16:55:06.913000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46759 -> 192.168.50.40:443
+11/05/2026-16:55:43.575000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.70:45657 -> 203.0.113.44:443
+11/05/2026-16:56:04.926000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:59621 -> 192.168.50.74:443
+11/05/2026-16:56:35.642000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:37564 -> 192.168.50.9:22
+11/05/2026-16:56:59.370000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58141 -> 192.168.50.5:22
+11/05/2026-16:57:37.177000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:38277 -> 192.168.50.2:22
+11/05/2026-16:57:38.099000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36943 -> 192.168.50.46:22
+11/05/2026-16:58:02.585000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49547 -> 192.168.50.70:22
+11/05/2026-16:59:21.102000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44281 -> 192.168.50.3:80
+11/05/2026-17:00:11.356000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.34:54065 -> 198.51.100.53:53
+11/05/2026-17:00:12.880000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.59:52030 -> 192.168.50.3:80
+11/05/2026-17:00:22.182000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48574 -> 192.168.50.3:80
+11/05/2026-17:00:50.800000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:65296 -> 192.168.50.3:80
+11/05/2026-17:02:08.303000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.21:65331 -> 198.51.100.53:53
+11/05/2026-17:03:05.831000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.34:49630 -> 198.51.100.53:53
+11/05/2026-17:03:37.364000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.73:46230 -> 203.0.113.44:443
+11/05/2026-17:04:28.430000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57318 -> 192.168.50.38:80
+11/05/2026-17:04:31.409000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.40:63667 -> 192.168.50.3:80
+11/05/2026-17:05:47.970000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44554 -> 192.168.50.3:80
+11/05/2026-17:06:17.876000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.32:47220 -> 198.51.100.53:53
+11/05/2026-17:06:23.343000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.24:46566 -> 203.0.113.44:443
+11/05/2026-17:06:23.470000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.39:59922 -> 192.168.50.3:80
+11/05/2026-17:07:08.674000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43749 -> 192.168.50.7:22
+11/05/2026-17:07:34.547000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63977 -> 192.168.50.40:22
+11/05/2026-17:07:40.682000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58734 -> 192.168.50.9:3389
+11/05/2026-17:07:44.786000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.46:56490 -> 192.168.50.76:445
+11/05/2026-17:08:32.486000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:38301 -> 192.168.50.29:80
+11/05/2026-17:08:57.566000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.29:34175 -> 203.0.113.44:443
+11/05/2026-17:09:07.061000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.27:55220 -> 192.168.50.3:80
+11/05/2026-17:10:40.467000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.36:34512 -> 198.51.100.53:53
+11/05/2026-17:10:46.397000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:35834 -> 192.168.50.3:80
+11/05/2026-17:10:57.062000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:36142 -> 192.168.50.2:22
+11/05/2026-17:11:13.581000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.22:37557 -> 203.0.113.44:443
+11/05/2026-17:11:34.702000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.47:61536 -> 203.0.113.44:443
+11/05/2026-17:12:35.032000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.35:58436 -> 192.168.50.3:80
+11/05/2026-17:12:52.244000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.77:52936 -> 192.168.50.3:80
+11/05/2026-17:12:54.074000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:56474 -> 192.168.50.3:80
+11/05/2026-17:12:55.813000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:41263 -> 192.168.50.26:3389
+11/05/2026-17:13:17.782000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.23:34631 -> 203.0.113.44:443
+11/05/2026-17:14:50.028000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.71:64625 -> 198.51.100.53:53
+11/05/2026-17:14:52.774000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34144 -> 192.168.50.76:445
+11/05/2026-17:15:01.726000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40819 -> 192.168.50.59:443
+11/05/2026-17:15:34.092000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.24:42920 -> 198.51.100.53:53
+11/05/2026-17:17:23.861000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.30:63770 -> 192.168.50.58:445
+11/05/2026-17:17:37.291000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53577 -> 192.168.50.32:80
+11/05/2026-17:18:04.595000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:46872 -> 192.168.50.8:22
+11/05/2026-17:18:16.715000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.47:33851 -> 203.0.113.44:443
+11/05/2026-17:19:20.613000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:47540 -> 192.168.50.3:80
+11/05/2026-17:19:24.624000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.75:34507 -> 203.0.113.44:443
+11/05/2026-17:19:46.751000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.71:34354 -> 192.168.50.49:445
+11/05/2026-17:20:26.300000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58425 -> 192.168.50.22:22
+11/05/2026-17:21:01.351000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:60210 -> 192.168.50.48:80
+11/05/2026-17:21:48.058000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:54657 -> 192.168.50.3:80
+11/05/2026-17:22:22.416000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39926 -> 192.168.50.3:80
+11/05/2026-17:23:29.059000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43145 -> 192.168.50.35:80
+11/05/2026-17:23:37.522000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.71:46455 -> 192.168.50.70:445
+11/05/2026-17:23:56.452000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.78:39378 -> 192.168.50.44:445
+11/05/2026-17:24:16.739000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:45470 -> 192.168.50.3:80
+11/05/2026-17:25:10.004000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.38:63833 -> 198.51.100.53:53
+11/05/2026-17:25:13.737000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:49212 -> 192.168.50.3:80
+11/05/2026-17:25:30.611000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:36182 -> 192.168.50.5:22
+11/05/2026-17:25:40.152000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.70:61835 -> 203.0.113.44:443
+11/05/2026-17:27:09.629000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.20:63528 -> 203.0.113.44:443
+11/05/2026-17:27:40.762000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.38:41470 -> 192.168.50.44:445
+11/05/2026-17:28:12.884000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:43401 -> 192.168.50.3:80
+11/05/2026-17:28:27.300000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.70:40190 -> 203.0.113.44:443
+11/05/2026-17:29:00.665000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51780 -> 192.168.50.47:22
+11/05/2026-17:29:48.079000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:33416 -> 192.168.50.3:80
+11/05/2026-17:30:32.024000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.57:39843 -> 203.0.113.44:443
+11/05/2026-17:30:33.544000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58132 -> 192.168.50.37:3389
+11/05/2026-17:30:47.933000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:37167 -> 192.168.50.7:22
+11/05/2026-17:31:53.700000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55422 -> 192.168.50.3:80
+11/05/2026-17:33:16.403000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.55:38587 -> 198.51.100.53:53
+11/05/2026-17:34:46.549000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.36:45844 -> 198.51.100.53:53
+11/05/2026-17:35:44.423000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.53:34105 -> 203.0.113.44:443
+11/05/2026-17:37:35.856000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.29:49212 -> 198.51.100.53:53
+11/05/2026-17:38:34.041000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51097 -> 192.168.50.37:443
+11/05/2026-17:38:40.160000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57223 -> 192.168.50.8:443
+11/05/2026-17:39:26.595000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:60552 -> 192.168.50.9:22
+11/05/2026-17:39:39.584000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:60984 -> 192.168.50.3:80
+11/05/2026-17:40:53.095000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:40480 -> 192.168.50.7:22
+11/05/2026-17:41:50.724000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:56826 -> 192.168.50.3:80
+11/05/2026-17:42:04.332000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:65103 -> 192.168.50.3:22
+11/05/2026-17:43:12.899000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.31:49705 -> 203.0.113.44:443
+11/05/2026-17:43:39.316000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.74:44453 -> 192.168.50.38:445
+11/05/2026-17:43:44.268000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.70:48730 -> 203.0.113.44:443
+11/05/2026-17:43:50.131000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:34795 -> 192.168.50.3:80
+11/05/2026-17:44:02.829000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48450 -> 192.168.50.3:80
+11/05/2026-17:44:53.580000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.25:46332 -> 198.51.100.53:53
+11/05/2026-17:45:17.427000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.55:41476 -> 203.0.113.44:443
+11/05/2026-17:45:27.358000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.78:55138 -> 203.0.113.44:443
+11/05/2026-17:45:47.199000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.43:46873 -> 203.0.113.44:443
+11/05/2026-17:46:01.573000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.42:38557 -> 203.0.113.44:443
+11/05/2026-17:46:19.590000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.24:47907 -> 203.0.113.44:443
+11/05/2026-17:46:40.435000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.40:46488 -> 192.168.50.50:445
+11/05/2026-17:47:44.895000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:64588 -> 192.168.50.3:80
+11/05/2026-17:47:46.577000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.52:60070 -> 203.0.113.44:443
+11/05/2026-17:47:51.428000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.75:36809 -> 203.0.113.44:443
+11/05/2026-17:49:22.359000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42454 -> 192.168.50.71:3389
+11/05/2026-17:51:05.653000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.73:35042 -> 192.168.50.3:80
+11/05/2026-17:51:12.736000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40879 -> 192.168.50.25:3389
+11/05/2026-17:51:14.813000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:40552 -> 192.168.50.7:22
+11/05/2026-17:51:23.883000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.46:46222 -> 192.168.50.74:445
+11/05/2026-17:52:00.260000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:52450 -> 192.168.50.9:22
+11/05/2026-17:53:11.311000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:40550 -> 192.168.50.3:80
+11/05/2026-17:53:12.075000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.71:39978 -> 203.0.113.44:443
+11/05/2026-17:53:48.867000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:60395 -> 192.168.50.2:22
+11/05/2026-17:53:59.916000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49639 -> 192.168.50.32:3389
+11/05/2026-17:54:01.436000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53120 -> 192.168.50.77:445
+11/05/2026-17:55:30.529000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:60108 -> 192.168.50.7:22
+11/05/2026-17:55:51.645000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:57679 -> 192.168.50.6:22
+11/05/2026-17:56:29.254000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42610 -> 192.168.50.49:445
+11/05/2026-17:58:35.187000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.57:36163 -> 203.0.113.44:443
+11/05/2026-17:59:03.909000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44039 -> 192.168.50.3:80
+11/05/2026-17:59:08.426000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.75:49250 -> 198.51.100.53:53
+11/05/2026-17:59:36.997000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.52:64202 -> 192.168.50.3:80
+11/05/2026-18:00:18.826000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.77:64647 -> 192.168.50.49:445
+11/05/2026-18:01:30.573000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.43:60328 -> 192.168.50.41:445
+11/05/2026-18:01:33.536000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53425 -> 192.168.50.71:3389
+11/05/2026-18:01:36.057000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58866 -> 192.168.50.4:22
+11/05/2026-18:02:04.998000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.54:33875 -> 198.51.100.53:53
+11/05/2026-18:02:59.861000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43806 -> 192.168.50.56:443
+11/05/2026-18:03:49.122000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:61226 -> 192.168.50.44:445
+11/05/2026-18:04:49.517000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47027 -> 192.168.50.59:3389
+11/05/2026-18:04:50.860000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.50:33761 -> 203.0.113.44:443
+11/05/2026-18:05:00.708000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.29:47562 -> 203.0.113.44:443
+11/05/2026-18:05:36.019000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46314 -> 192.168.50.33:80
+11/05/2026-18:06:18.164000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.23:42284 -> 203.0.113.44:443
+11/05/2026-18:06:31.992000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.30:49831 -> 203.0.113.44:443
+11/05/2026-18:06:37.668000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:38993 -> 192.168.50.42:22
+11/05/2026-18:07:10.963000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63629 -> 192.168.50.47:445
+11/05/2026-18:07:11.766000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:46582 -> 192.168.50.3:22
+11/05/2026-18:08:01.985000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.24:49748 -> 203.0.113.44:443
+11/05/2026-18:08:27.493000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.59:49132 -> 203.0.113.44:443
+11/05/2026-18:08:30.232000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:39958 -> 192.168.50.4:22
+11/05/2026-18:08:51.425000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44639 -> 192.168.50.3:80
+11/05/2026-18:10:20.921000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.33:54550 -> 203.0.113.44:443
+11/05/2026-18:10:47.166000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.50:42719 -> 203.0.113.44:443
+11/05/2026-18:11:19.561000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:56339 -> 192.168.50.42:22
+11/05/2026-18:11:37.137000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:59203 -> 192.168.50.25:443
+11/05/2026-18:11:48.356000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.76:59593 -> 192.168.50.3:80
+11/05/2026-18:12:12.465000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.35:56808 -> 192.168.50.29:445
+11/05/2026-18:12:17.278000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54864 -> 192.168.50.76:22
+11/05/2026-18:13:26.142000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:63578 -> 192.168.50.4:22
+11/05/2026-18:13:54.623000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53036 -> 192.168.50.79:3389
+11/05/2026-18:14:14.595000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47905 -> 192.168.50.70:22
+11/05/2026-18:14:15.688000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57681 -> 192.168.50.39:80
+11/05/2026-18:14:47.916000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:38097 -> 192.168.50.8:22
+11/05/2026-18:15:01.906000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.43:40739 -> 198.51.100.53:53
+11/05/2026-18:15:50.291000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:56801 -> 192.168.50.8:22
+11/05/2026-18:16:00.713000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:50910 -> 192.168.50.3:80
+11/05/2026-18:16:06.667000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.38:49988 -> 203.0.113.44:443
+11/05/2026-18:16:08.023000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58886 -> 192.168.50.5:22
+11/05/2026-18:16:11.465000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:51541 -> 192.168.50.3:80
+11/05/2026-18:16:42.928000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.20:45755 -> 198.51.100.53:53
+11/05/2026-18:17:32.553000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:45628 -> 192.168.50.2:22
+11/05/2026-18:18:20.397000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:37568 -> 192.168.50.3:80
+11/05/2026-18:18:33.889000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:38684 -> 192.168.50.76:80
+11/05/2026-18:18:42.253000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:59651 -> 192.168.50.4:22
+11/05/2026-18:19:04.300000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.78:50348 -> 203.0.113.44:443
+11/05/2026-18:19:17.218000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.23:45685 -> 203.0.113.44:443
+11/05/2026-18:19:32.127000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:40527 -> 192.168.50.3:80
+11/05/2026-18:19:45.725000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.78:43537 -> 203.0.113.44:443
+11/05/2026-18:19:59.042000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.51:55813 -> 203.0.113.44:443
+11/05/2026-18:20:01.043000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.50:54694 -> 198.51.100.53:53
+11/05/2026-18:20:59.078000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:43397 -> 192.168.50.3:80
+11/05/2026-18:21:36.833000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49107 -> 192.168.50.74:80
+11/05/2026-18:21:43.480000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:61461 -> 192.168.50.2:22
+11/05/2026-18:21:47.254000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:44511 -> 192.168.50.51:443
+11/05/2026-18:21:54.708000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53315 -> 192.168.50.56:80
+11/05/2026-18:22:44.306000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38619 -> 192.168.50.3:80
+11/05/2026-18:22:55.764000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:60980 -> 192.168.50.4:22
+11/05/2026-18:22:58.022000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.21:41486 -> 203.0.113.44:443
+11/05/2026-18:23:14.156000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.78:63383 -> 203.0.113.44:443
+11/05/2026-18:24:53.432000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.24:63826 -> 203.0.113.44:443
+11/05/2026-18:24:59.807000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:56226 -> 192.168.50.3:80
+11/05/2026-18:26:10.888000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.57:65198 -> 192.168.50.30:445
+11/05/2026-18:26:13.541000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43951 -> 192.168.50.29:22
+11/05/2026-18:26:57.060000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:48343 -> 192.168.50.5:3389
+11/05/2026-18:28:04.979000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:64627 -> 192.168.50.35:3389
+11/05/2026-18:29:56.007000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.75:43042 -> 203.0.113.44:443
+11/05/2026-18:30:05.367000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.22:37504 -> 192.168.50.3:80
+11/05/2026-18:30:51.590000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.75:45171 -> 203.0.113.44:443
+11/05/2026-18:31:23.279000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.33:51697 -> 198.51.100.53:53
+11/05/2026-18:31:58.234000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42891 -> 192.168.50.52:80
+11/05/2026-18:32:53.734000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:59224 -> 192.168.50.9:22
+11/05/2026-18:32:56.433000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.33:49894 -> 192.168.50.3:80
+11/05/2026-18:33:48.785000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.56:57585 -> 192.168.50.3:80
+11/05/2026-18:34:00.187000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:52557 -> 192.168.50.2:22
+11/05/2026-18:34:26.639000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.70:35766 -> 198.51.100.53:53
+11/05/2026-18:35:20.193000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58108 -> 192.168.50.37:80
+11/05/2026-18:38:00.363000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.21:63837 -> 192.168.50.3:80
+11/05/2026-18:38:09.491000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43643 -> 192.168.50.7:22
+11/05/2026-18:38:11.646000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.51:58226 -> 192.168.50.31:445
+11/05/2026-18:38:31.720000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:61333 -> 192.168.50.5:443
+11/05/2026-18:39:56.644000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54361 -> 192.168.50.70:445
+11/05/2026-18:40:43.804000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.34:52611 -> 192.168.50.50:445
+11/05/2026-18:40:56.765000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.29:41157 -> 198.51.100.53:53
+11/05/2026-18:41:23.189000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.47:44715 -> 203.0.113.44:443
+11/05/2026-18:41:37.016000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:57733 -> 192.168.50.3:80
+11/05/2026-18:41:40.396000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.52:52731 -> 198.51.100.53:53
+11/05/2026-18:41:47.396000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38599 -> 192.168.50.3:80
+11/05/2026-18:42:44.776000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.57:63136 -> 192.168.50.3:80
+11/05/2026-18:42:58.954000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46277 -> 192.168.50.54:445
+11/05/2026-18:43:46.470000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.75:34226 -> 203.0.113.44:443
+11/05/2026-18:43:56.640000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.24:55223 -> 192.168.50.3:80
+11/05/2026-18:44:45.976000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38271 -> 192.168.50.3:80
+11/05/2026-18:45:04.397000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.72:34408 -> 203.0.113.44:443
+11/05/2026-18:45:10.952000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38125 -> 192.168.50.3:80
+11/05/2026-18:45:37.667000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:60302 -> 192.168.50.3:80
+11/05/2026-18:45:51.430000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.37:39841 -> 203.0.113.44:443
+11/05/2026-18:45:56.665000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:46699 -> 192.168.50.5:22
+11/05/2026-18:46:34.519000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:49748 -> 192.168.50.6:22
+11/05/2026-18:47:20.782000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:36566 -> 192.168.50.3:80
+11/05/2026-18:47:25.882000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53257 -> 192.168.50.3:22
+11/05/2026-18:47:45.093000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47693 -> 192.168.50.71:443
+11/05/2026-18:48:06.086000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63467 -> 192.168.50.55:445
+11/05/2026-18:48:08.502000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.26:32978 -> 198.51.100.53:53
+11/05/2026-18:49:49.532000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.23:64872 -> 198.51.100.53:53
+11/05/2026-18:49:55.464000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.20:56037 -> 198.51.100.53:53
+11/05/2026-18:50:41.312000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:41701 -> 192.168.50.25:22
+11/05/2026-18:50:43.840000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.44:61644 -> 203.0.113.44:443
+11/05/2026-18:51:51.176000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:62325 -> 192.168.50.51:445
+11/05/2026-18:52:51.110000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35763 -> 192.168.50.57:80
+11/05/2026-18:53:03.804000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.74:63257 -> 192.168.50.72:445
+11/05/2026-18:53:26.599000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.26:47149 -> 198.51.100.53:53
+11/05/2026-18:53:30.213000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.72:41816 -> 203.0.113.44:443
+11/05/2026-18:53:31.435000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.73:60217 -> 203.0.113.44:443
+11/05/2026-18:54:12.228000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54136 -> 192.168.50.35:80
+11/05/2026-18:55:34.855000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:65086 -> 192.168.50.3:80
+11/05/2026-18:56:42.496000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.76:49917 -> 198.51.100.53:53
+11/05/2026-18:59:22.554000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.27:61974 -> 192.168.50.3:80
+11/05/2026-18:59:48.765000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:64242 -> 192.168.50.73:22
+11/05/2026-19:01:26.841000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:64201 -> 192.168.50.8:22
+11/05/2026-19:02:03.862000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36638 -> 192.168.50.57:80
+11/05/2026-19:02:15.665000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.58:55623 -> 203.0.113.44:443
+11/05/2026-19:02:34.255000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.25:50366 -> 203.0.113.44:443
+11/05/2026-19:02:57.313000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.47:36059 -> 203.0.113.44:443
+11/05/2026-19:03:06.379000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.73:47957 -> 203.0.113.44:443
+11/05/2026-19:03:55.085000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:46967 -> 192.168.50.6:22
+11/05/2026-19:04:02.160000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.25:48794 -> 198.51.100.53:53
+11/05/2026-19:04:25.711000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.52:34074 -> 203.0.113.44:443
+11/05/2026-19:04:32.338000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.54:50470 -> 203.0.113.44:443
+11/05/2026-19:05:05.078000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.51:52054 -> 192.168.50.3:80
+11/05/2026-19:06:45.968000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.42:59517 -> 203.0.113.44:443
+11/05/2026-19:07:17.486000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.27:42806 -> 203.0.113.44:443
+11/05/2026-19:07:20.559000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.25:42212 -> 203.0.113.44:443
+11/05/2026-19:07:40.010000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:44084 -> 192.168.50.6:22
+11/05/2026-19:07:45.809000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:41836 -> 192.168.50.39:3389
+11/05/2026-19:07:58.401000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.39:58282 -> 192.168.50.31:445
+11/05/2026-19:08:02.365000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:37106 -> 192.168.50.4:22
+11/05/2026-19:09:05.303000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.43:39019 -> 192.168.50.3:80
+11/05/2026-19:09:19.684000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.57:62272 -> 203.0.113.44:443
+11/05/2026-19:10:12.309000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:61491 -> 192.168.50.58:443
+11/05/2026-19:10:15.682000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.25:49860 -> 203.0.113.44:443
+11/05/2026-19:10:38.615000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:41807 -> 192.168.50.57:22
+11/05/2026-19:11:03.063000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.22:60242 -> 192.168.50.32:445
+11/05/2026-19:11:35.311000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.21:35837 -> 192.168.50.3:80
+11/05/2026-19:11:45.662000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.28:46717 -> 203.0.113.44:443
+11/05/2026-19:12:19.917000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40922 -> 192.168.50.20:80
+11/05/2026-19:12:53.516000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.77:53373 -> 198.51.100.53:53
+11/05/2026-19:12:53.811000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.50:35349 -> 203.0.113.44:443
+11/05/2026-19:12:55.572000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47029 -> 192.168.50.55:443
+11/05/2026-19:13:14.405000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.31:34753 -> 203.0.113.44:443
+11/05/2026-19:14:04.142000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.59:54496 -> 192.168.50.3:80
+11/05/2026-19:14:16.173000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.58:65200 -> 203.0.113.44:443
+11/05/2026-19:17:01.174000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.38:59762 -> 198.51.100.53:53
+11/05/2026-19:17:44.915000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.33:56557 -> 198.51.100.53:53
+11/05/2026-19:17:47.461000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:61009 -> 192.168.50.3:80
+11/05/2026-19:17:53.013000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:40103 -> 192.168.50.3:80
+11/05/2026-19:18:16.688000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.70:39328 -> 198.51.100.53:53
+11/05/2026-19:18:39.691000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49334 -> 192.168.50.27:80
+11/05/2026-19:19:06.775000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49300 -> 192.168.50.47:22
+11/05/2026-19:20:11.613000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.26:39148 -> 198.51.100.53:53
+11/05/2026-19:20:28.099000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:47120 -> 192.168.50.3:80
+11/05/2026-19:20:30.715000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:35548 -> 192.168.50.3:80
+11/05/2026-19:20:55.754000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:59337 -> 192.168.50.3:80
+11/05/2026-19:21:21.223000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46255 -> 192.168.50.2:445
+11/05/2026-19:21:29.636000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:36201 -> 192.168.50.3:80
+11/05/2026-19:22:20.486000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:55980 -> 192.168.50.32:3389
+11/05/2026-19:23:09.155000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38329 -> 192.168.50.3:80
+11/05/2026-19:23:18.051000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:60595 -> 192.168.50.5:22
+11/05/2026-19:23:25.512000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:38469 -> 192.168.50.3:80
+11/05/2026-19:24:47.221000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.77:47968 -> 203.0.113.44:443
+11/05/2026-19:25:12.839000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:59465 -> 192.168.50.3:80
+11/05/2026-19:26:15.896000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.33:62369 -> 192.168.50.3:80
+11/05/2026-19:26:32.375000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:39169 -> 192.168.50.6:22
+11/05/2026-19:27:26.481000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.38:45035 -> 192.168.50.43:445
+11/05/2026-19:29:06.238000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.24:55256 -> 198.51.100.53:53
+11/05/2026-19:29:07.022000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.42:61901 -> 203.0.113.44:443
+11/05/2026-19:29:10.599000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.73:55701 -> 192.168.50.79:445
+11/05/2026-19:29:45.891000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.56:50242 -> 192.168.50.3:80
+11/05/2026-19:29:55.531000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54717 -> 192.168.50.3:443
+11/05/2026-19:30:05.772000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:59393 -> 192.168.50.5:22
+11/05/2026-19:30:32.563000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.47:43826 -> 203.0.113.44:443
+11/05/2026-19:31:13.007000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.72:60080 -> 192.168.50.25:445
+11/05/2026-19:31:14.156000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.34:49030 -> 198.51.100.53:53
+11/05/2026-19:31:28.041000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:52468 -> 192.168.50.9:22
+11/05/2026-19:31:52.789000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:40399 -> 192.168.50.55:80
+11/05/2026-19:32:03.712000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52874 -> 192.168.50.75:445
+11/05/2026-19:32:53.499000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:41787 -> 192.168.50.3:80
+11/05/2026-19:33:36.633000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:62231 -> 192.168.50.21:445
+11/05/2026-19:34:08.183000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:51677 -> 192.168.50.3:22
+11/05/2026-19:34:23.514000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.25:42925 -> 203.0.113.44:443
+11/05/2026-19:34:25.517000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.40:43920 -> 203.0.113.44:443
+11/05/2026-19:35:09.679000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:48413 -> 192.168.50.7:445
+11/05/2026-19:35:48.750000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.49:53783 -> 192.168.50.42:445
+11/05/2026-19:35:52.861000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.52:44537 -> 198.51.100.53:53
+11/05/2026-19:36:48.231000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:37868 -> 192.168.50.39:445
+11/05/2026-19:36:59.008000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.41:49283 -> 198.51.100.53:53
+11/05/2026-19:37:07.646000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.22:38331 -> 198.51.100.53:53
+11/05/2026-19:37:26.396000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.35:52263 -> 192.168.50.3:80
+11/05/2026-19:37:45.641000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:55667 -> 192.168.50.56:3389
+11/05/2026-19:39:11.251000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.44:41324 -> 203.0.113.44:443
+11/05/2026-19:39:14.868000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.43:59110 -> 203.0.113.44:443
+11/05/2026-19:39:18.729000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.49:42207 -> 192.168.50.51:445
+11/05/2026-19:40:06.584000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39308 -> 192.168.50.3:80
+11/05/2026-19:41:07.502000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54451 -> 192.168.50.54:3389
+11/05/2026-19:41:07.509000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.32:59565 -> 203.0.113.44:443
+11/05/2026-19:41:53.643000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.79:61141 -> 192.168.50.22:445
+11/05/2026-19:42:00.931000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.78:55582 -> 203.0.113.44:443
+11/05/2026-19:42:30.003000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:41674 -> 192.168.50.44:3389
+11/05/2026-19:42:31.459000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.21:40240 -> 198.51.100.53:53
+11/05/2026-19:43:02.637000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:38237 -> 192.168.50.6:22
+11/05/2026-19:43:07.127000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:51565 -> 192.168.50.3:80
+11/05/2026-19:43:35.439000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.54:59752 -> 203.0.113.44:443
+11/05/2026-19:44:02.893000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33741 -> 192.168.50.78:445
+11/05/2026-19:44:22.533000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.39:60882 -> 192.168.50.3:80
+11/05/2026-19:44:34.872000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.76:58958 -> 203.0.113.44:443
+11/05/2026-19:45:25.344000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48357 -> 192.168.50.3:80
+11/05/2026-19:45:29.139000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.37:61868 -> 192.168.50.38:445
+11/05/2026-19:45:51.246000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58542 -> 192.168.50.3:22
+11/05/2026-19:48:04.727000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:60812 -> 192.168.50.3:80
+11/05/2026-19:48:42.176000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44376 -> 192.168.50.3:80
+11/05/2026-19:49:13.242000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.28:54428 -> 198.51.100.53:53
+11/05/2026-19:49:19.800000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:54625 -> 192.168.50.3:80
+11/05/2026-19:49:31.519000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:59353 -> 192.168.50.3:80
+11/05/2026-19:49:44.107000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36744 -> 192.168.50.35:3389
+11/05/2026-19:50:01.129000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.48:60276 -> 192.168.50.3:80
+11/05/2026-19:50:53.190000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46746 -> 192.168.50.4:80
+11/05/2026-19:51:06.327000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.76:38527 -> 192.168.50.6:445
+11/05/2026-19:51:14.569000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63506 -> 192.168.50.3:80
+11/05/2026-19:51:25.523000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.40:58140 -> 203.0.113.44:443
+11/05/2026-19:51:37.079000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:53314 -> 192.168.50.77:3389
+11/05/2026-19:51:41.267000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.20:52142 -> 203.0.113.44:443
+11/05/2026-19:51:53.748000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.23:55626 -> 192.168.50.77:445
+11/05/2026-19:52:42.298000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34975 -> 192.168.50.7:22
+11/05/2026-19:53:29.760000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:63748 -> 192.168.50.9:22
+11/05/2026-19:53:40.603000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51633 -> 192.168.50.49:3389
+11/05/2026-19:54:03.951000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:54578 -> 192.168.50.59:22
+11/05/2026-19:54:15.393000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.28:51673 -> 203.0.113.44:443
+11/05/2026-19:54:25.667000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34102 -> 192.168.50.3:22
+11/05/2026-19:54:36.924000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35477 -> 192.168.50.38:443
+11/05/2026-19:55:38.969000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:53807 -> 192.168.50.8:22
+11/05/2026-19:55:47.782000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:54005 -> 192.168.50.3:80
+11/05/2026-19:55:49.112000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.48:56731 -> 192.168.50.3:80
+11/05/2026-19:56:05.869000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:62662 -> 192.168.50.3:80
+11/05/2026-19:56:13.842000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35133 -> 192.168.50.70:443
+11/05/2026-19:58:41.860000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.74:54263 -> 203.0.113.44:443
+11/05/2026-20:00:03.911000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.52:47642 -> 203.0.113.44:443
+11/05/2026-20:01:43.590000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:38895 -> 192.168.50.6:22
+11/05/2026-20:03:10.032000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:52112 -> 192.168.50.3:80
+11/05/2026-20:04:09.599000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.73:56001 -> 198.51.100.53:53
+11/05/2026-20:04:13.288000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:34612 -> 192.168.50.3:80
+11/05/2026-20:04:58.236000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58103 -> 192.168.50.6:22
+11/05/2026-20:06:18.132000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35470 -> 192.168.50.32:443
+11/05/2026-20:06:20.142000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:48968 -> 192.168.50.9:22
+11/05/2026-20:09:33.711000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.32:41285 -> 203.0.113.44:443
+11/05/2026-20:10:02.453000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.56:49878 -> 203.0.113.44:443
+11/05/2026-20:10:26.107000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.58:50037 -> 192.168.50.59:445
+11/05/2026-20:10:57.312000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63420 -> 192.168.50.3:80
+11/05/2026-20:11:14.426000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:46186 -> 192.168.50.3:80
+11/05/2026-20:12:11.681000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.30:48197 -> 192.168.50.54:445
+11/05/2026-20:12:12.857000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:49998 -> 192.168.50.33:445
+11/05/2026-20:12:21.610000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:45072 -> 192.168.50.3:80
+11/05/2026-20:12:24.683000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:59245 -> 192.168.50.3:80
+11/05/2026-20:13:26.958000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.20:57261 -> 192.168.50.3:80
+11/05/2026-20:13:37.222000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:55158 -> 192.168.50.9:22
+11/05/2026-20:14:28.451000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.55:64171 -> 192.168.50.57:445
+11/05/2026-20:14:51.769000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.26:55841 -> 198.51.100.53:53
+11/05/2026-20:15:51.741000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:56689 -> 192.168.50.3:80
+11/05/2026-20:17:07.186000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.26:39975 -> 203.0.113.44:443
+11/05/2026-20:17:16.604000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:43005 -> 192.168.50.3:80
+11/05/2026-20:17:34.175000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.32:49839 -> 203.0.113.44:443
+11/05/2026-20:18:09.624000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.51:57065 -> 192.168.50.55:445
+11/05/2026-20:18:24.602000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55104 -> 192.168.50.3:80
+11/05/2026-20:19:31.813000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.50:63660 -> 192.168.50.3:80
+11/05/2026-20:20:02.759000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.32:47958 -> 192.168.50.71:445
+11/05/2026-20:20:16.903000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:61988 -> 192.168.50.9:22
+11/05/2026-20:20:18.488000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:55178 -> 192.168.50.27:3389
+11/05/2026-20:20:35.490000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.51:60603 -> 192.168.50.42:445
+11/05/2026-20:20:43.582000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.71:42684 -> 198.51.100.53:53
+11/05/2026-20:21:04.491000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63753 -> 192.168.50.42:80
+11/05/2026-20:21:52.960000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.55:40446 -> 192.168.50.33:445
+11/05/2026-20:22:49.916000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.56:34228 -> 203.0.113.44:443
+11/05/2026-20:23:07.064000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:55745 -> 192.168.50.78:22
+11/05/2026-20:23:52.597000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:39748 -> 192.168.50.5:22
+11/05/2026-20:24:01.263000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.32:52311 -> 203.0.113.44:443
+11/05/2026-20:25:00.585000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36554 -> 192.168.50.31:445
+11/05/2026-20:25:49.469000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.46:59149 -> 192.168.50.43:445
+11/05/2026-20:25:55.480000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:41099 -> 192.168.50.3:80
+11/05/2026-20:26:00.445000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45044 -> 192.168.50.21:445
+11/05/2026-20:26:41.178000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:53092 -> 192.168.50.3:80
+11/05/2026-20:28:39.711000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.34:61920 -> 192.168.50.73:445
+11/05/2026-20:29:37.002000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:55341 -> 192.168.50.3:80
+11/05/2026-20:29:52.880000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:52362 -> 192.168.50.3:80
+11/05/2026-20:30:52.714000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.49:41347 -> 192.168.50.42:445
+11/05/2026-20:31:18.071000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39425 -> 192.168.50.3:80
+11/05/2026-20:32:29.100000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63600 -> 192.168.50.24:445
+11/05/2026-20:32:32.731000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:44089 -> 192.168.50.27:445
+11/05/2026-20:32:39.556000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45847 -> 192.168.50.49:445
+11/05/2026-20:33:50.915000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.79:59169 -> 192.168.50.53:445
+11/05/2026-20:34:16.034000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:38054 -> 192.168.50.5:22
+11/05/2026-20:34:28.995000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:35168 -> 192.168.50.8:22
+11/05/2026-20:34:38.790000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:65407 -> 192.168.50.3:22
+11/05/2026-20:34:58.877000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.59:61994 -> 203.0.113.44:443
+11/05/2026-20:35:22.822000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58224 -> 192.168.50.5:22
+11/05/2026-20:35:24.471000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:60298 -> 192.168.50.3:80
+11/05/2026-20:35:36.213000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:48100 -> 192.168.50.50:443
+11/05/2026-20:36:08.312000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:37872 -> 192.168.50.3:80
+11/05/2026-20:37:19.870000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42701 -> 192.168.50.28:80
+11/05/2026-20:38:13.891000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.36:50565 -> 203.0.113.44:443
+11/05/2026-20:38:55.861000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.76:63504 -> 203.0.113.44:443
+11/05/2026-20:38:57.493000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63385 -> 192.168.50.3:80
+11/05/2026-20:38:57.695000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.51:58899 -> 192.168.50.3:80
+11/05/2026-20:39:19.677000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.58:43595 -> 203.0.113.44:443
+11/05/2026-20:39:43.690000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42650 -> 192.168.50.39:22
+11/05/2026-20:39:56.174000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:61694 -> 192.168.50.3:80
+11/05/2026-20:40:51.160000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:49320 -> 192.168.50.3:80
+11/05/2026-20:41:47.133000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.77:41351 -> 192.168.50.39:445
+11/05/2026-20:42:55.045000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:46053 -> 192.168.50.3:80
+11/05/2026-20:43:22.365000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.27:46863 -> 203.0.113.44:443
+11/05/2026-20:44:20.468000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.56:44438 -> 192.168.50.45:445
+11/05/2026-20:45:15.690000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.44:64512 -> 198.51.100.53:53
+11/05/2026-20:45:16.387000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.30:43499 -> 192.168.50.3:80
+11/05/2026-20:45:34.295000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51730 -> 192.168.50.48:443
+11/05/2026-20:45:41.912000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.50:55981 -> 192.168.50.76:445
+11/05/2026-20:45:48.412000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35453 -> 192.168.50.23:22
+11/05/2026-20:46:13.339000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.39:65223 -> 198.51.100.53:53
+11/05/2026-20:48:29.828000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34770 -> 192.168.50.53:443
+11/05/2026-20:48:30.014000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.24:59807 -> 192.168.50.33:445
+11/05/2026-20:49:23.139000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63939 -> 192.168.50.5:22
+11/05/2026-20:50:26.529000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39130 -> 192.168.50.3:80
+11/05/2026-20:50:47.376000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:62101 -> 192.168.50.59:22
+11/05/2026-20:51:37.670000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.35:43724 -> 203.0.113.44:443
+11/05/2026-20:52:17.369000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.29:62167 -> 192.168.50.3:80
+11/05/2026-20:52:28.635000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:34867 -> 192.168.50.52:80
+11/05/2026-20:52:40.326000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:54211 -> 192.168.50.3:22
+11/05/2026-20:54:26.562000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:58819 -> 192.168.50.4:22
+11/05/2026-20:56:48.019000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:35337 -> 192.168.50.3:80
+11/05/2026-20:57:26.020000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.31:50803 -> 203.0.113.44:443
+11/05/2026-20:58:08.015000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.23:35449 -> 203.0.113.44:443
+11/05/2026-20:59:03.367000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.51:56026 -> 203.0.113.44:443
+11/05/2026-20:59:03.475000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:46409 -> 192.168.50.59:3389
+11/05/2026-20:59:46.437000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33229 -> 192.168.50.41:445
+11/05/2026-21:00:56.090000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:44369 -> 192.168.50.9:22
+11/05/2026-21:01:21.178000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:37666 -> 192.168.50.34:22
+11/05/2026-21:02:16.450000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:36365 -> 192.168.50.7:22
+11/05/2026-21:02:53.262000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36418 -> 192.168.50.57:80
+11/05/2026-21:03:03.097000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.43:62774 -> 198.51.100.53:53
+11/05/2026-21:03:17.582000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33025 -> 192.168.50.29:80
+11/05/2026-21:03:54.597000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58160 -> 192.168.50.50:22
+11/05/2026-21:04:10.856000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.37:57329 -> 203.0.113.44:443
+11/05/2026-21:04:19.437000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.59:52692 -> 203.0.113.44:443
+11/05/2026-21:04:20.169000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.24:40732 -> 203.0.113.44:443
+11/05/2026-21:04:52.487000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:35541 -> 192.168.50.3:80
+11/05/2026-21:05:12.807000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.51:46829 -> 203.0.113.44:443
+11/05/2026-21:05:18.351000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:61639 -> 192.168.50.3:80
+11/05/2026-21:05:30.481000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.77:61111 -> 192.168.50.3:80
+11/05/2026-21:05:52.815000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:40035 -> 192.168.50.2:22
+11/05/2026-21:07:21.679000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.59:35728 -> 203.0.113.44:443
+11/05/2026-21:08:36.588000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:33978 -> 192.168.50.3:80
+11/05/2026-21:09:15.252000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.73:45033 -> 192.168.50.3:80
+11/05/2026-21:09:38.709000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.52:54911 -> 203.0.113.44:443
+11/05/2026-21:10:28.168000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:51139 -> 192.168.50.79:22
+11/05/2026-21:10:29.246000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.44:43017 -> 192.168.50.42:445
+11/05/2026-21:10:32.501000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.59:61609 -> 203.0.113.44:443
+11/05/2026-21:10:38.495000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57438 -> 192.168.50.51:22
+11/05/2026-21:11:27.453000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:56877 -> 192.168.50.3:80
+11/05/2026-21:12:13.431000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.32:50205 -> 203.0.113.44:443
+11/05/2026-21:12:29.841000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:47217 -> 192.168.50.3:80
+11/05/2026-21:13:11.465000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:60912 -> 192.168.50.45:22
+11/05/2026-21:13:40.545000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.78:45508 -> 192.168.50.28:445
+11/05/2026-21:13:57.985000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.57:37280 -> 192.168.50.50:445
+11/05/2026-21:14:54.824000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:45632 -> 192.168.50.28:22
+11/05/2026-21:15:36.014000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43396 -> 192.168.50.7:22
+11/05/2026-21:16:45.203000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.49:52334 -> 203.0.113.44:443
+11/05/2026-21:16:54.610000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.54:40228 -> 192.168.50.70:445
+11/05/2026-21:18:08.616000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.78:53667 -> 192.168.50.43:445
+11/05/2026-21:18:09.146000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.59:64003 -> 203.0.113.44:443
+11/05/2026-21:18:39.624000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43185 -> 192.168.50.25:80
+11/05/2026-21:18:44.678000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:39395 -> 192.168.50.5:22
+11/05/2026-21:18:48.659000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.39:59846 -> 192.168.50.27:445
+11/05/2026-21:19:15.503000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.53:55763 -> 203.0.113.44:443
+11/05/2026-21:22:18.720000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.35:45518 -> 198.51.100.53:53
+11/05/2026-21:22:50.794000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.70:58990 -> 192.168.50.3:80
+11/05/2026-21:24:12.896000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43341 -> 192.168.50.75:3389
+11/05/2026-21:24:18.153000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.75:36972 -> 203.0.113.44:443
+11/05/2026-21:24:31.011000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:49636 -> 192.168.50.3:80
+11/05/2026-21:25:01.505000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:62692 -> 192.168.50.3:80
+11/05/2026-21:26:07.850000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.25:57552 -> 192.168.50.3:80
+11/05/2026-21:26:30.014000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.58:60090 -> 198.51.100.53:53
+11/05/2026-21:27:12.867000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:48573 -> 192.168.50.3:80
+11/05/2026-21:27:14.800000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.74:58519 -> 203.0.113.44:443
+11/05/2026-21:27:32.497000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35483 -> 192.168.50.21:80
+11/05/2026-21:27:34.374000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.53:53308 -> 203.0.113.44:443
+11/05/2026-21:27:52.246000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:50368 -> 192.168.50.7:22
+11/05/2026-21:28:36.323000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33781 -> 192.168.50.45:443
+11/05/2026-21:29:08.319000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.50:49815 -> 203.0.113.44:443
+11/05/2026-21:29:25.092000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.75:58134 -> 203.0.113.44:443
+11/05/2026-21:29:37.829000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.71:55391 -> 192.168.50.3:80
+11/05/2026-21:29:56.747000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.77:60955 -> 198.51.100.53:53
+11/05/2026-21:29:59.342000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.34:57890 -> 192.168.50.38:445
+11/05/2026-21:30:11.895000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:42368 -> 192.168.50.3:80
+11/05/2026-21:30:32.174000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:50100 -> 192.168.50.3:80
+11/05/2026-21:31:52.782000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.32:62062 -> 203.0.113.44:443
+11/05/2026-21:32:09.302000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:64962 -> 192.168.50.77:22
+11/05/2026-21:32:51.091000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.76:62319 -> 192.168.50.3:80
+11/05/2026-21:33:56.645000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.43:55992 -> 203.0.113.44:443
+11/05/2026-21:34:21.005000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.76:59135 -> 203.0.113.44:443
+11/05/2026-21:34:34.420000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:42274 -> 192.168.50.3:80
+11/05/2026-21:34:59.980000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:33991 -> 192.168.50.3:80
+11/05/2026-21:35:06.267000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.21:35928 -> 203.0.113.44:443
+11/05/2026-21:36:03.946000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.55:54733 -> 192.168.50.53:445
+11/05/2026-21:36:06.321000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:35511 -> 192.168.50.44:22
+11/05/2026-21:36:16.100000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:63251 -> 192.168.50.3:80
+11/05/2026-21:36:25.212000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.57:43822 -> 203.0.113.44:443
+11/05/2026-21:38:33.732000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:42491 -> 192.168.50.5:22
+11/05/2026-21:38:38.751000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:36156 -> 192.168.50.35:3389
+11/05/2026-21:39:16.573000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:34045 -> 192.168.50.3:80
+11/05/2026-21:39:23.316000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:55518 -> 192.168.50.49:443
+11/05/2026-21:40:25.934000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:57623 -> 192.168.50.4:22
+11/05/2026-21:40:55.031000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:54263 -> 192.168.50.3:80
+11/05/2026-21:41:36.053000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.51:47469 -> 203.0.113.44:443
+11/05/2026-21:42:10.686000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:55082 -> 192.168.50.33:445
+11/05/2026-21:43:15.050000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.21:55038 -> 203.0.113.44:443
+11/05/2026-21:45:26.993000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.48:57788 -> 192.168.50.3:80
+11/05/2026-21:45:48.933000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.28:37292 -> 192.168.50.3:80
+11/05/2026-21:46:35.669000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.29:35328 -> 198.51.100.53:53
+11/05/2026-21:46:38.705000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:34884 -> 192.168.50.6:22
+11/05/2026-21:46:51.766000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:35006 -> 192.168.50.3:80
+11/05/2026-21:46:54.310000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.21:34853 -> 192.168.50.3:80
+11/05/2026-21:46:54.427000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.46:33937 -> 203.0.113.44:443
+11/05/2026-21:47:06.548000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:35109 -> 192.168.50.7:22
+11/05/2026-21:47:13.156000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.73:51087 -> 203.0.113.44:443
+11/05/2026-21:47:39.927000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.78:33193 -> 203.0.113.44:443
+11/05/2026-21:48:25.523000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:45160 -> 192.168.50.3:80
+11/05/2026-21:48:41.061000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:51286 -> 192.168.50.3:80
+11/05/2026-21:48:41.655000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.76:64155 -> 198.51.100.53:53
+11/05/2026-21:48:42.141000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:43251 -> 192.168.50.34:80
+11/05/2026-21:49:11.248000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:39156 -> 192.168.50.3:80
+11/05/2026-21:49:18.433000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44933 -> 192.168.50.3:80
+11/05/2026-21:49:56.687000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:57628 -> 192.168.50.47:3389
+11/05/2026-21:50:19.347000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:47884 -> 192.168.50.76:80
+11/05/2026-21:50:22.950000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63693 -> 192.168.50.39:80
+11/05/2026-21:50:33.879000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:34041 -> 192.168.50.3:80
+11/05/2026-21:50:45.811000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.41:49388 -> 203.0.113.44:443
+11/05/2026-21:51:47.601000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.31:41744 -> 203.0.113.44:443
+11/05/2026-21:52:03.471000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:36864 -> 192.168.50.2:22
+11/05/2026-21:52:16.171000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:34176 -> 192.168.50.3:80
+11/05/2026-21:54:30.555000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.39:39857 -> 203.0.113.44:443
+11/05/2026-21:54:30.915000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:58199 -> 192.168.50.23:3389
+11/05/2026-21:55:05.159000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:37965 -> 192.168.50.8:445
+11/05/2026-21:55:10.271000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.51:51775 -> 203.0.113.44:443
+11/05/2026-21:55:16.175000  [**] [1:9000005:1] SIMULATED Periodic Beaconing [**] [Classification: A Network Trojan was detected] [Priority: 1] {TCP} 192.168.50.77:60043 -> 203.0.113.44:443
+11/05/2026-21:56:02.626000  [**] [1:9000007:1] SIMULATED TLS Unusual SNI [**] [Classification: Potentially Bad Traffic] [Priority: 2] {TCP} 192.168.50.31:47904 -> 203.0.113.44:443
+11/05/2026-21:57:43.350000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33506 -> 192.168.50.52:445
+11/05/2026-21:57:45.854000  [**] [1:9000008:1] SIMULATED Cleartext Credential Attempt [**] [Classification: Policy Violation] [Priority: 2] {TCP} 192.168.50.52:44583 -> 192.168.50.3:80
+11/05/2026-21:58:05.011000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:33581 -> 192.168.50.57:80
+11/05/2026-21:58:32.373000  [**] [1:9000004:1] SIMULATED HTTP Admin Path Probe [**] [Classification: Web Application Attack] [Priority: 2] {TCP} 203.0.113.77:44050 -> 192.168.50.3:80
+11/05/2026-21:58:49.324000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:52687 -> 192.168.50.54:3389
+11/05/2026-21:58:59.522000  [**] [1:9000001:1] SIMULATED Nmap Scan Activity [**] [Classification: Attempted Information Leak] [Priority: 2] {TCP} 203.0.113.25:63791 -> 192.168.50.5:80
+11/05/2026-21:59:31.372000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:43054 -> 192.168.50.6:22
+11/05/2026-21:59:38.032000  [**] [1:9000006:1] SIMULATED SMB Lateral Movement [**] [Classification: Potential Corporate Privacy Violation] [Priority: 1] {TCP} 192.168.50.51:48694 -> 192.168.50.34:445
+11/05/2026-21:59:48.242000  [**] [1:9000002:1] SIMULATED SSH Brute Force [**] [Classification: Attempted Administrator Privilege Gain] [Priority: 1] {TCP} 203.0.113.25:37403 -> 192.168.50.6:22
+11/05/2026-21:59:51.008000  [**] [1:9000003:1] SIMULATED DNS Tunneling Pattern [**] [Classification: Potentially Bad Traffic] [Priority: 1] {UDP} 192.168.50.46:52840 -> 198.51.100.53:53

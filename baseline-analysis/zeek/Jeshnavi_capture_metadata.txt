@@ -1,0 +1,32 @@
+File name:           ../baseline.pcapng
+File type:           Wireshark/... - pcapng
+File encapsulation:  Ethernet
+File timestamp precision:  nanoseconds (9)
+Packet size limit:   file hdr: (not set)
+Number of packets:   13 k
+File size:           5,515 kB
+Data size:           5,058 kB
+Capture duration:    299.995696900 seconds
+First packet time:   2026-10-23 08:58:08.449780259
+Last packet time:    2026-10-23 09:03:08.445477159
+Data byte rate:      16 kBps
+Data bit rate:       134 kbps
+Average packet size: 369.07 bytes
+Average packet rate: 45 packets/s
+SHA256:              cce854e890887e3ab89c382f1c80746284eaaba18612f9f42f85360667ffd3b9
+SHA1:                5eada6c46be8ba831259f402cd0f39ac1a0081a0
+Strict time order:   True
+Capture hardware:    AMD Ryzen 5 3500U with Radeon Vega Mobile Gfx (with SSE4.2)
+Capture oper-sys:    Linux 7.0.0-38-generic
+Capture application: Dumpcap (Wireshark) 4.2.2 (Git v4.2.2 packaged as 4.2.2-1.1build3)
+Number of interfaces in file: 1
+Interface #0 info:
+                     Name = enp0s3
+                     Encapsulation = Ethernet (1 - ether)
+                     Capture length = 262144
+                     Time precision = nanoseconds (9)
+                     Time ticks per second = 1000000000
+                     Time resolution = 0x09
+                     Operating system = Linux 7.0.0-38-generic
+                     Number of stat entries = 1
+                     Number of packets = 13707
